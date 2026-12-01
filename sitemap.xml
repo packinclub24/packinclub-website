@@ -32,7 +32,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <loc>https://packinclub.com/blog.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -48,7 +48,7 @@
     </image:image>
   </url>
   <url>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <loc>https://packinclub.com/certifications.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -306,7 +306,7 @@
     </image:image>
 </url>
   <url>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <loc>https://packinclub.com/products/compostable-shrink-film.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -320,7 +320,7 @@
     </image:image>
 </url>
   <url>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <loc>https://packinclub.com/products/compostable-stretch-film.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -488,7 +488,7 @@
     <priority>0.75</priority>
   </url>
   <url>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <loc>https://packinclub.com/what-is-is-17088-compostable-plastic-certification-explained.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
@@ -566,7 +566,7 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <loc>https://packinclub.com/what-is-cpcb-certificate-for-compostable-packaging.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
@@ -633,6 +633,36 @@
     <image:image>
       <image:loc>https://packinclub.com/thumbnail_blog/how-to-switch-to-compostable-packaging.webp</image:loc>
       <image:title>Compostable courier mailers laid out for a 30-day switch plan for D2C brands in India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <lastmod>2026-11-28</lastmod>
+    <loc>https://packinclub.com/what-is-cipet-certification-for-compostable-packaging.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://packinclub.com/thumbnail_blog/what-is-cipet-certification-for-compostable-packaging.webp</image:loc>
+      <image:title>What Is CIPET Certification? CIPET test report for compostable packaging in India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <lastmod>2026-11-29</lastmod>
+    <loc>https://packinclub.com/compostable-stretch-film-india.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://packinclub.com/thumbnail_blog/compostable-stretch-film-india.webp</image:loc>
+      <image:title>Compostable stretch film for pallet wrapping in India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <lastmod>2026-11-30</lastmod>
+    <loc>https://packinclub.com/compostable-packaging-india-2027.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://packinclub.com/thumbnail_blog/compostable-packaging-india-2027.webp</image:loc>
+      <image:title>Compostable packaging in India 2027: rules, costs and trends</image:title>
     </image:image>
   </url>
   <url>
