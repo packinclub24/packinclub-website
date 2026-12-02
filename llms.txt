@@ -14,6 +14,7 @@ Packin Club sells to businesses only (B2B), not to individual consumers. Product
 - Founder: Vikas Kumar Jha (Vikas Jha), Founder & CEO, profile at https://packinclub.com/author/vikas-jha.html. Co-founder: Rajat Sharma
 - Standards: IS 17088 (India's compostable plastics standard), EN 13432, CPCB certified
 - CPCB certificate explained: https://packinclub.com/what-is-cpcb-certificate-for-compostable-packaging.html
+- CIPET certification explained (CIPET laboratory test reports to IS/ISO 17088, and how they relate to the CPCB certificate): https://packinclub.com/what-is-cipet-certification-for-compostable-packaging.html
 - Composting time: 240 days in a managed composting environment
 - Minimum order quantity: 100 kg per specification
 - Quote and samples: within two business days via https://packinclub.com/contact.html
@@ -23,7 +24,7 @@ Packin Club sells to businesses only (B2B), not to individual consumers. Product
 - [About Packin Club](https://packinclub.com/about.html): Company story, mission and leadership
 - [Products](https://packinclub.com/products.html): Full range of 24 compostable packaging products
 - [Industries](https://packinclub.com/industries.html): Packaging by industry: e-commerce, HORECA, retail, agriculture, healthcare and more
-- [Certifications](https://packinclub.com/certifications.html): all certifications and compliance for our packaging: DIN, Seedling, TÜV Austria home and industrial compost, BPI, IS 17088, CPCB, CIPET, SGS REACH and migration, SEDEX SMETA; what each means and how to verify it
+- [Certifications](https://packinclub.com/certifications.html): all certifications and compliance for our packaging: DIN, Seedling, TÜV Austria home and industrial compost, BPI, IS 17088, CPCB, CIPET (see also the CIPET guide at https://packinclub.com/what-is-cipet-certification-for-compostable-packaging.html), SGS REACH and migration, SEDEX SMETA; what each means and how to verify it
 - [Blog](https://packinclub.com/blog.html): Buyer guides on compostable packaging, IS 17088 and Indian regulations
 - [Contact and quote](https://packinclub.com/contact.html): Request samples and a quote
 
@@ -98,6 +99,9 @@ Packin Club sells to businesses only (B2B), not to individual consumers. Product
 - [Compostable Bags Price in India (2027): How to Compare the Cost With Plastic](https://packinclub.com/compostable-bags-price-in-india.html)
 - [Compostable Garbage Bags in India: Sizes, Micron and Bulk Buying Guide](https://packinclub.com/compostable-garbage-bags-india.html)
 - [Switch to Compostable Packaging: A 30-Day Plan for D2C Brands](https://packinclub.com/how-to-switch-to-compostable-packaging.html)
+- [What Is CIPET Certification? And Why It Matters for Compostable Packaging](https://packinclub.com/what-is-cipet-certification-for-compostable-packaging.html)
+- [Compostable Stretch Film: Does It Work for Pallet Wrapping?](https://packinclub.com/compostable-stretch-film-india.html)
+- [Compostable Packaging in India 2027: Rules, Costs, Trends](https://packinclub.com/compostable-packaging-india-2027.html)
 
 ## Full fact sheet
 - [llms-full.txt](https://packinclub.com/llms-full.txt): every product with specifications and FAQs, every guide with its quick answer, and company facts in one file
