@@ -10,7 +10,11 @@
   Then run:   node check-blog-post.js <slug>.html --fix
 */
 const fs = require('fs'), vm = require('vm'), path = require('path');
-const { apply: applyAuthor } = require('./apply-author.js');   // sets the author (Vikas Jha) + author card
+let AUTHOR_BOX = '';   // copied from the template page (apply-author.js not needed when the template already has the author card)
+function applyAuthor(html) {
+  if (/class="pc-author-box"/.test(html)) return html;
+  return html.replace('</article>', AUTHOR_BOX + '</article>');
+}
 const ROOT = process.cwd();
 const TEMPLATE = 'what-is-cpcb-certificate-for-compostable-packaging.html';
 const SITE = 'https://packinclub.com/';
@@ -19,11 +23,16 @@ const sb = { window: {}, console }; vm.createContext(sb);
 vm.runInContext(fs.readFileSync(path.join(ROOT, 'blog-data.js'), 'utf8'), sb);
 const POSTS = sb.window.PACKIN_BLOG.posts;
 const bySlug = s => POSTS.find(p => p.slug === s);
-const sp = { window: {}, console }; vm.createContext(sp);
-vm.runInContext(fs.readFileSync(path.join(ROOT, 'product-data.js'), 'utf8'), sp);
-const PRODUCTS = {}; sp.window.PACKIN.products.forEach(p => { PRODUCTS[p.slug] = p; });
+const PRODUCTS = {};
+fs.readFileSync(path.join(ROOT, 'llms.txt'), 'utf8').split('\n').forEach(l => {
+  const m = l.match(/^- \[([^\]]+)\]\(https:\/\/packinclub\.com\/products\/([a-z0-9-]+)\.html\): (.*)$/);
+  if (m) PRODUCTS[m[2]] = { name: m[1], blurb: m[3] };
+});
 
 const RELATED_PRODUCTS = {
+  'what-is-cipet-certification-for-compostable-packaging': ['compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-garbage-bags', 'compostable-garment-bags'],
+  'compostable-stretch-film-india': ['compostable-stretch-film', 'compostable-shrink-film', 'compostable-cling-film', 'compostable-electrical-wire-packaging-wrap'],
+  'compostable-packaging-india-2027': ['compostable-courier-bags-mailers', 'compostable-carry-bags-on-roll', 'compostable-garbage-bags', 'compostable-pouches'],
   'plastic-waste-management-rules-2026-packaging-checklist': ['compostable-carry-bags', 'compostable-courier-bags-mailers', 'compostable-garbage-bags', 'compostable-grocery-bags'],
   'compostable-packaging-distributorship-india': ['compostable-carry-bags', 'compostable-garbage-bags', 'compostable-courier-bags-mailers', 'compostable-pouches'],
   'compostable-packaging-for-quick-commerce-and-dark-stores': ['compostable-carry-bags-on-roll', 'compostable-grocery-bags-on-roll', 'compostable-carry-bags', 'compostable-courier-bags-mailers'],
@@ -32,6 +41,9 @@ const RELATED_PRODUCTS = {
   'how-to-switch-to-compostable-packaging': ['compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-garment-bags', 'compostable-pouches']
 };
 const KEEP_READING = {
+  'what-is-cipet-certification-for-compostable-packaging': ['what-is-cpcb-certificate-for-compostable-packaging', 'what-is-is-17088-compostable-plastic-certification-explained', 'how-to-spot-greenwashing-in-eco-friendly-packaging'],
+  'compostable-stretch-film-india': ['compostable-bags-price-in-india', 'how-long-does-compostable-packaging-take-to-decompose', 'what-is-cpcb-certificate-for-compostable-packaging'],
+  'compostable-packaging-india-2027': ['plastic-waste-management-rules-2026-packaging-checklist', 'compostable-packaging-for-quick-commerce-and-dark-stores', 'how-to-switch-to-compostable-packaging'],
   'plastic-waste-management-rules-2026-packaging-checklist': ['what-is-cpcb-certificate-for-compostable-packaging', 'india-s-single-use-plastic-ban-a-practical-compliance-guide-for-businesses', 'compostable-packaging-distributorship-india'],
   'compostable-packaging-distributorship-india': ['what-is-cpcb-certificate-for-compostable-packaging', 'plastic-waste-management-rules-2026-packaging-checklist', 'compostable-bags-price-in-india'],
   'compostable-packaging-for-quick-commerce-and-dark-stores': ['compostable-courier-bags-for-e-commerce-the-complete-guide', 'courier-bag-sizes-chart', 'compostable-bags-price-in-india'],
@@ -57,6 +69,7 @@ function build(slug) {
   const url = SITE + slug + '.html';
   const ogName = slug + '-og.jpg';
   let tpl = fs.readFileSync(path.join(ROOT, TEMPLATE), 'utf8');
+  { const b0 = tpl.indexOf('<div class="pc-author-box"'); const b1 = tpl.indexOf('</article>', b0); if (b0 > -1) AUTHOR_BOX = tpl.slice(b0, b1); }
 
   // ---------------- link engine: first occurrence of each anchor, whole article ----------------
   const links = [];
