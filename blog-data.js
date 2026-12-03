@@ -3982,6 +3982,887 @@
   ]
 },
 
+    {
+      "title": "What Is CIPET Certification? And Why It Matters for Compostable Packaging",
+      "slug": "what-is-cipet-certification-for-compostable-packaging",
+      "cat": "Certification",
+      "keyword": "CIPET certification",
+      "secondaryKeywords": [
+        "CIPET certified compostable packaging",
+        "CIPET test report for compostable plastic",
+        "CIPET IS 17088 testing",
+        "what is CIPET",
+        "CIPET compostable bags",
+        "CIPET lab testing India",
+        "CIPET vs CPCB certificate",
+        "CIPET certificate for biodegradable plastic",
+        "compostable plastic testing laboratory India",
+        "how to verify a CIPET test report"
+      ],
+      "searchIntent": "Informational and verification intent, buyers checking what a CIPET test report is and how it relates to the CPCB certificate and IS 17088",
+      "date": "2026-11-28",
+      "readMins": 8,
+      "author": "Vikas Jha",
+      "excerpt": "CIPET is the government institute whose laboratories test compostable plastic to IS 17088. Here is what a CIPET test report covers, how it feeds into CPCB certification, and how to read one before you buy.",
+      "metaTitle": "CIPET Certification for Compostable Packaging",
+      "metaDescription": "What CIPET certification means for compostable packaging: what CIPET tests, how its report feeds a CPCB certificate, and how to check a supplier’s report.",
+      "imageAlt": "Packin Club graphic explaining CIPET certification and IS 17088 testing for compostable packaging",
+      "imageFilename": "what-is-cipet-certification-for-compostable-packaging.webp",
+      "quickAnswer": "CIPET, the Central Institute of Petrochemicals Engineering & Technology, is a government institute whose laboratories test compostable plastic against IS/ISO 17088. A CIPET test report is not the licence to sell. It is the evidence that goes into the CPCB certificate application. Ask any supplier for both documents, and check that the report covers the exact product you are buying.",
+      "pullQuote": "CIPET shows that the product passed the test. CPCB gives the maker permission to sell it.",
+      "pullAfter": 5,
+      "internalLinks": [
+        {
+          "anchor": "CPCB certificate",
+          "targetSlug": "what-is-cpcb-certificate-for-compostable-packaging"
+        },
+        {
+          "anchor": "explainer on IS 17088",
+          "targetSlug": "what-is-is-17088-compostable-plastic-certification-explained"
+        },
+        {
+          "anchor": "compostable vs biodegradable",
+          "targetSlug": "compostable-vs-biodegradable-packaging-what-s-the-real-difference"
+        },
+        {
+          "anchor": "spot greenwashing",
+          "targetSlug": "how-to-spot-greenwashing-in-eco-friendly-packaging"
+        }
+      ],
+      "pageLinks": [
+        {
+          "anchor": "certifications page",
+          "href": "certifications.html"
+        },
+        {
+          "anchor": "24 products",
+          "href": "products.html"
+        },
+        {
+          "anchor": "compostable courier bags",
+          "href": "products/compostable-courier-bags-mailers.html"
+        },
+        {
+          "anchor": "Request a quote",
+          "href": "contact.html"
+        }
+      ],
+      "externalReferences": [
+        "CIPET (Central Institute of Petrochemicals Engineering & Technology), technology support pages on testing compostable material to ISO 17088 (cipet.gov.in)",
+        "CPCB, Standard Operating Procedure for issuing certificates to compostable plastic makers and sellers",
+        "NABL accreditation certificate, CIPET: SARP-LARPM Bhubaneswar (ISO/IEC 17025:2017)",
+        "Brihanmumbai Municipal Corporation, tender for supply of compostable bags to hospitals (2024)",
+        "Plastic Waste Management Rules, 2016 (as amended), Ministry of Environment, Forest and Climate Change"
+      ],
+      "takeaways": [
+        "CIPET is a government institute whose laboratories test compostable plastic to IS/ISO 17088 and issue test reports.",
+        "A CIPET report is evidence, not permission. The CPCB certificate is what lets a maker market compostable plastic.",
+        "The test covers four things: disintegration, biodegradation, ecotoxicity and heavy metals. A product must pass all four.",
+        "Check that the report names your supplier, the product, the thickness and the standard.",
+        "Ask for the CIPET report and the CPCB certificate together, for the exact product you plan to buy."
+      ],
+      "body": [
+        {
+          "p": [
+            "Search for compostable packaging in India and one name keeps coming back: CIPET. It appears on supplier websites, in tender documents and in certificate folders. Yet many buyers are unsure what it is, what it proves and how it differs from a CPCB certificate or from IS 17088.",
+            "This guide explains CIPET certification in plain language. It covers what CIPET is, what its laboratories test, how a CIPET report fits into the CPCB certificate process, and how to read a report before you place an order. Packin Club’s compostable products are tested under CIPET, and our certifications page lists the documents in one place."
+          ]
+        },
+        {
+          "h": "What Is CIPET?",
+          "p": [
+            "CIPET stands for the Central Institute of Petrochemicals Engineering & Technology. It was earlier called the Central Institute of Plastics Engineering & Technology. It is a national institute under the Department of Chemicals & Petrochemicals, Government of India, with centres in many states. Its work covers training, technology support and testing for the plastics industry.",
+            "For compostable packaging, the part that matters is testing. Several CIPET centres run laboratories that test plastic samples to IS/ISO 17088, the standard for compostable plastics. Some of these laboratories hold NABL accreditation under ISO/IEC 17025 for parts of that test scope, so it is worth checking the scope of the specific laboratory that issued a report."
+          ]
+        },
+        {
+          "h": "Is CIPET Certification a Real Certificate?",
+          "p": [
+            "Strictly speaking, CIPET does not certify a product for sale. It tests the product and issues a test report. The legal permission to market compostable plastic carry bags and commodities comes from the Central Pollution Control Board (CPCB), in the form of a CPCB certificate.",
+            "People still say “CIPET certified”, and that is fine as shorthand. It means the product was tested at a CIPET laboratory and passed. Just remember that the report is the evidence and the CPCB certificate is the permission. A supplier needs both."
+          ]
+        },
+        {
+          "h": "What Does CIPET Test in Compostable Plastic?",
+          "p": [
+            "A test to IS/ISO 17088 checks four things. A product has to pass all four. Passing three out of four is still a fail."
+          ],
+          "table": {
+            "headers": [
+              "Test",
+              "What it checks",
+              "Why it matters"
+            ],
+            "rows": [
+              [
+                "Disintegration",
+                "Whether the product breaks into small fragments within about 12 weeks in a composting environment",
+                "Shows the bag or film does not linger as visible plastic in the compost"
+              ],
+              [
+                "Biodegradation",
+                "Whether the plastic’s carbon is converted to carbon dioxide by microbes, up to 180 days",
+                "Shows the material is consumed by microbes and does not just crumble into microplastics"
+              ],
+              [
+                "Ecotoxicity",
+                "Whether the finished compost still supports healthy plant growth",
+                "Checks that the compost is safe to use on soil"
+              ],
+              [
+                "Heavy metals and hazardous substances",
+                "Whether regulated metals and other substances stay within the limits in the standard",
+                "Keeps harmful residues out of soil"
+              ]
+            ]
+          }
+        },
+        {
+          "p": [
+            "The sample is made at the maker’s own unit, not prepared specially for the laboratory. That is why a report belongs to a specific product made at a specific factory."
+          ]
+        },
+        {
+          "h": "How a CIPET Report Fits Into the CPCB Certificate Process",
+          "p": [
+            "CPCB’s procedure asks the maker to submit a test report to IS/ISO 17088 with the application. The sample must be made at the unit that is being certified and tested at CIPET or another laboratory that CPCB recognises. The usual order looks like this:"
+          ],
+          "ul": [
+            "Make the sample. The maker produces the product at the unit that will hold the certificate.",
+            "Send it to the laboratory. The sample goes to CIPET or another laboratory that CPCB recognises, with details of the material and thickness.",
+            "Wait for the test. Biodegradation testing alone can run for up to 180 days, so a report takes months, not weeks.",
+            "Receive the test report. It states the result for each IS/ISO 17088 parameter.",
+            "Apply to CPCB. The report goes in with the application, the State Pollution Control Board consent and other documents. CPCB then issues the certificate with a number and a validity date."
+          ]
+        },
+        {
+          "h": "CIPET vs CPCB vs IS 17088: What Is the Difference?",
+          "p": [
+            "Buyers often mix up three names that do three different jobs. This table keeps them apart."
+          ],
+          "table": {
+            "headers": [
+              "Name",
+              "What it is",
+              "What it gives you"
+            ],
+            "rows": [
+              [
+                "IS/ISO 17088",
+                "The Indian standard for compostable plastics",
+                "The tests and pass marks a product must meet"
+              ],
+              [
+                "CIPET",
+                "A government institute whose laboratories run the tests",
+                "A test report showing the result against the standard"
+              ],
+              [
+                "CPCB certificate",
+                "The regulator’s certificate issued to a maker or seller",
+                "Legal permission to market compostable plastic carry bags and commodities"
+              ],
+              [
+                "Other third-party marks (DIN, Seedling, TÜV Austria, BPI)",
+                "Certificates from other certifying bodies",
+                "Extra proof for export buyers and large brands"
+              ]
+            ]
+          }
+        },
+        {
+          "p": [
+            "Our explainer on IS 17088 covers the standard in detail, and our certifications page shows how each of Packin Club’s certificates fits together."
+          ]
+        },
+        {
+          "h": "How to Read a CIPET Test Report Before You Buy",
+          "p": [
+            "A report is only useful if it matches what you are buying. Check these points before you accept it:"
+          ],
+          "ul": [
+            "Company. The maker’s name and unit address should match your supplier. A report issued to another company does not cover your supplier.",
+            "Product. The report should name the product, material and thickness. A report for a thick carry bag does not automatically cover a thin mailer or a film.",
+            "Standard. It should name IS/ISO 17088. Current rules and procedures refer to the 2021 edition, so check which edition was used.",
+            "Results. Look for a result against each of the four parameters, not a one-line summary.",
+            "Laboratory and date. Note which CIPET centre issued the report and when. An old report may not reflect the product being made today.",
+            "Certificate. The CPCB certificate number and validity date should sit alongside the report."
+          ]
+        },
+        {
+          "p": [
+            "You can request the documents for any Packin Club product with your quote. If a supplier will not show a full report, treat the claim on the pack as only a claim."
+          ]
+        },
+        {
+          "h": "Why Buyers and Tenders Ask for CIPET Reports",
+          "p": [
+            "CIPET is a name buyers recognise because it is a government institute, and procurement documents often mention it. A 2024 Brihanmumbai Municipal Corporation tender for compostable bags for hospitals, for example, named CIPET laboratories as a source of the IS/ISO 17088 test report that bidders had to provide.",
+            "Large brands, hospitals, municipal bodies and export buyers ask for the same kind of proof. An independent report is harder to fake than a brochure claim, and it protects the buyer if a claim is ever questioned."
+          ]
+        },
+        {
+          "h": "Common Mistakes When Checking CIPET Certification",
+          "ul": [
+            "Treating a test report as a licence to sell. It is not. Ask for the CPCB certificate as well.",
+            "Accepting a report for a different product, thickness or factory.",
+            "Accepting a logo instead of a document. A CIPET logo on a website proves nothing. A report number, laboratory and date do.",
+            "Mixing up test types. A report to a different standard, such as a soil biodegradation test, does not support a compostable claim under IS/ISO 17088. Read compostable vs biodegradable to keep the two apart.",
+            "Skipping the other red flags. A CIPET report does not excuse vague labels. Our checklist on how to spot greenwashing shows what else to check."
+          ]
+        },
+        {
+          "h": "Packin Club and CIPET Testing",
+          "p": [
+            "Packin Club is a Delhi-based supplier of certified compostable packaging. Our range of 24 products, from compostable courier bags and carry bags to films and pouches, is made to IS 17088 and backed by CPCB certification.",
+            "CIPET testing sits alongside our other documents, including TÜV Austria, BPI, DIN, Seedling and SGS reports and a SEDEX SMETA audit. To see the paperwork for a specific product, Request a quote and tell us which product and thickness you plan to buy."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is CIPET certification?",
+          "a": "CIPET certification is shorthand for a compostable product having been tested at a laboratory of the Central Institute of Petrochemicals Engineering & Technology and passing IS/ISO 17088. CIPET issues a test report. The CPCB certificate is separate, and it is what allows a maker to market compostable plastic."
+        },
+        {
+          "q": "Is CIPET certification mandatory in India?",
+          "a": "The compulsory document is the CPCB certificate, which compostable plastic carry bags and commodities need before they are marketed or sold. That application needs an IS/ISO 17088 test report from CIPET or another laboratory that CPCB recognises. So a recognised laboratory report is required, and CIPET is one of the laboratories that provides it."
+        },
+        {
+          "q": "Is CIPET the same as CPCB?",
+          "a": "No. CIPET is an institute whose laboratories test products and issue reports. CPCB is the Central Pollution Control Board, the regulator that issues the certificate."
+        },
+        {
+          "q": "How long does CIPET testing take?",
+          "a": "The biodegradation test alone can run for up to 180 days, and the laboratory allots testing slots, so allow several months from sample submission to a final report. Ask the laboratory for its current timelines."
+        },
+        {
+          "q": "Does a CIPET report cover every product a supplier sells?",
+          "a": "Not automatically. A report covers the product, material and thickness that were tested at the named factory. Ask which products the report covers and whether each product family has its own report and certificate."
+        },
+        {
+          "q": "Are Packin Club products tested at CIPET?",
+          "a": "Yes. Packin Club’s compostable products are tested under CIPET and also hold a CPCB certificate and IS 17088 conformity. Our certifications page explains each document, and you can request copies for a specific product with your quote."
+        },
+        {
+          "q": "Does a CIPET report replace the CPCB certificate?",
+          "a": "No. The report is one of the documents CPCB needs for the application, and the certificate is issued separately by CPCB. A supplier selling compostable plastic carry bags or commodities should hold both."
+        },
+        {
+          "q": "How can I verify a CIPET test report?",
+          "a": "Ask the supplier for the full report, not a summary, and check the company name, product, standard, laboratory and date. You can also ask the issuing CIPET centre to confirm a report number. Then check the CPCB certificate on CPCB’s published list."
+        }
+      ]
+    },
+    {
+      "title": "Compostable Stretch Film: Does It Work for Pallet Wrapping?",
+      "slug": "compostable-stretch-film-india",
+      "cat": "Guides",
+      "keyword": "compostable stretch film India",
+      "secondaryKeywords": [
+        "compostable pallet wrap",
+        "compostable shrink film",
+        "PLA PBAT film",
+        "compostable stretch wrap",
+        "biodegradable stretch film India",
+        "compostable pallet wrapping film",
+        "eco-friendly stretch film",
+        "stretch film vs shrink film",
+        "compostable film for warehouses"
+      ],
+      "searchIntent": "Commercial investigation, logistics and warehouse buyers checking whether compostable stretch film performs well enough for pallet wrapping",
+      "date": "2026-11-29",
+      "readMins": 9,
+      "author": "Vikas Jha",
+      "excerpt": "Compostable stretch film can hold a pallet, but it is not a drop-in swap for every load. Here is how it performs on cling, stability and storage, where it works, where it does not, and how to trial it.",
+      "metaTitle": "Compostable Stretch Film India for Pallet Wrapping",
+      "metaDescription": "Does compostable stretch film work for pallet wrapping? Honest notes on cling, load stability and storage, where it falls short, and a trial plan.",
+      "imageAlt": "Illustration of a pallet wrapped in compostable stretch film, with the title Compostable Stretch Film: Does It Work for Pallet Wrapping?",
+      "imageFilename": "compostable-stretch-film-india.webp",
+      "quickAnswer": "Yes, for many pallets. Compostable stretch film holds loads through indoor warehousing and normal domestic transit. Packin Club’s film stretches up to 250% and comes in 17 to 25 microns, in hand and machine grades. Trial it first on heavy sharp-edged loads, outdoor storage and long, hot, humid freight, where any compostable film is under more stress.",
+      "pullQuote": "A pallet wrap is judged on one thing: does the load arrive standing? Compostable film has to pass that test first and the compost test second.",
+      "pullAfter": 1,
+      "internalLinks": [
+        {
+          "anchor": "compostable vs biodegradable",
+          "targetSlug": "compostable-vs-biodegradable-packaging-what-s-the-real-difference"
+        },
+        {
+          "anchor": "compostable bags price in India",
+          "targetSlug": "compostable-bags-price-in-india"
+        },
+        {
+          "anchor": "CPCB certificate",
+          "targetSlug": "what-is-cpcb-certificate-for-compostable-packaging"
+        },
+        {
+          "anchor": "industrial composting",
+          "targetSlug": "home-composting-vs-industrial-composting-what-you-need-to-know"
+        }
+      ],
+      "pageLinks": [
+        {
+          "anchor": "compostable stretch film product page",
+          "href": "products/compostable-stretch-film.html"
+        },
+        {
+          "anchor": "compostable shrink film",
+          "href": "products/compostable-shrink-film.html"
+        },
+        {
+          "anchor": "industrial packaging range",
+          "href": "compostable-industrial-packaging.html"
+        },
+        {
+          "anchor": "request samples",
+          "href": "contact.html"
+        },
+        {
+          "anchor": "Request a quote",
+          "href": "contact.html"
+        }
+      ],
+      "externalReferences": [
+        "Packin Club product specifications: compostable stretch film and compostable shrink film (width, thickness, stretch, shrink ratio, shelf life, minimum order)",
+        "CPCB, Compostable Plastic E-Certification portal",
+        "IS/ISO 17088:2021, Specifications for compostable plastics"
+      ],
+      "takeaways": [
+        "Compostable stretch film can wrap pallets for indoor warehousing and normal domestic transit. Test heavy, sharp-edged loads before you commit.",
+        "Packin Club’s film stretches up to 250%, is made in 17 to 25 microns and comes in hand and machine grades.",
+        "Most compostable films are PLA and PBAT blends. PBAT gives the stretch and PLA gives the stiffness.",
+        "Heat, humidity, sunlight and long storage are the weak points. Keep rolls cool and dry and use them within 12 months.",
+        "Trial on three pallets, then on a real lane, and compare cost per pallet rather than price per kg."
+      ],
+      "body": [
+        {
+          "p": [
+            "Pallet wrap is the quiet plastic of logistics. A single warehouse can use rolls of it every day, and almost all of it is thrown away within days. So it is fair to ask whether compostable stretch film can do the same job. The honest answer is yes for many pallets and no for a few, and the difference is worth knowing before you place an order.",
+            "This guide covers how compostable stretch film performs on cling, load stability and storage, what it is made of, where it works and where it does not, and how to trial it on your own line. It ends with a comparison against conventional film and a short FAQ. Specifications come from the Packin Club compostable stretch film product page."
+          ]
+        },
+        {
+          "h": "How Does Compostable Stretch Film Perform on a Pallet?",
+          "p": [
+            "Judge any pallet wrap on four things: cling, load stability, puncture resistance and storage life. Here is how compostable film behaves on each."
+          ],
+          "ul": [
+            "Cling. Stretch film holds because its layers stick to each other. Packin Club’s film is made for high stretch and strong cling, and it stretches up to 250%. Cling also depends on the grade and on the temperature where you wrap, so test it in your own conditions.",
+            "Load stability. The film must keep its tension after the wrap is finished. It is made for strong load retention. The real test is whether the pallet is still tight after a day, after a truck journey and after a week in the warehouse.",
+            "Puncture resistance. Carton corners are where film fails. The film is puncture resistant, but sharp metal, wooden crates and glass edges may need corner protectors, just as they do with conventional film.",
+            "Storage life. Unused rolls have a shelf life of 12 months from the date of manufacture and should be kept in a cool, dry place. A roll left in a hot, humid store can lose performance faster than conventional film would."
+          ]
+        },
+        {
+          "h": "What Is Compostable Stretch Film Made Of?",
+          "p": [
+            "Most compostable films are blends of two polymers. PBAT (polybutylene adipate terephthalate) is a flexible, tough and stretchy compostable polymer, which is why it suits a film that has to stretch. PLA (polylactic acid) is made from plant sugars and adds stiffness and strength, but it is brittle on its own. Blending the two, often with starch and other additives, gives a film with the stretch and toughness a pallet wrap needs. You will see this called PLA PBAT film.",
+            "Compostable does not mean plant-only. PBAT is usually made from fossil raw materials today. What makes the film compostable is how it breaks down, not where its carbon came from. In India that is tested to IS/ISO 17088 and recorded in a CPCB certificate. Our guide to compostable vs biodegradable explains why the two words are not interchangeable.",
+            "Packin Club’s specification states that the film returns to soil within 240 days in industrial composting. That is a statement about composting facilities, not about a warehouse floor or a landfill."
+          ]
+        },
+        {
+          "h": "Where Compostable Stretch Film Works Well",
+          "ul": [
+            "End-of-line bundling. Cartons, bundles and mixed pallets that leave the packing line and go straight to a dispatch bay.",
+            "Indoor warehouses and 3PLs. Stable temperatures and short stays suit compostable film best.",
+            "Domestic road freight. Covered trucks on lanes such as Delhi to Mumbai or Ludhiana to Chennai.",
+            "Small hand-wrapped loads. The 250 mm roll suits smaller loads and bundles, and the 500 mm roll suits full pallets.",
+            "Machine lines. A machine grade is made for high-volume lines and heavier pallets. Run a trial and adjust the pre-stretch before you judge it.",
+            "Brands with a plastic-reduction commitment. D2C brands, food and FMCG makers and retailers that already use compostable mailers and bags often want their pallets to match."
+          ]
+        },
+        {
+          "h": "Where It Does Not Work Yet",
+          "p": [
+            "No honest guide should skip this part. These are the cases where compostable film needs care, or where conventional film is still the better choice."
+          ],
+          "ul": [
+            "Outdoor or long-term storage. Sun, rain and weeks of waiting are hard on any compostable film. If pallets sit outside, cover them or use conventional film.",
+            "Long sea freight in hot, humid containers. Heat and humidity speed up the ageing of compostable polymers. Trial on the real route before you commit.",
+            "Heavy loads with sharp edges. Steel, glass, cut stone and rough crates can cut through any thin film. Use corner boards and test heavier gauges.",
+            "Automatic wrappers set up for conventional film. Pre-stretch and tension settings may need adjusting, so ask for a machine-grade trial before a production order.",
+            "Places with no composting route. If used film goes to general waste, the end-of-life benefit is small. Arrange collection with a composter that accepts compostable film, or let customers know how to dispose of it."
+          ]
+        },
+        {
+          "p": [
+            "None of these is a reason to avoid compostable film. They are reasons to trial it on your real loads rather than assume."
+          ]
+        },
+        {
+          "h": "How to Trial Compostable Stretch Film on Your Line",
+          "p": [
+            "A fair trial takes about two weeks and uses a few rolls. Follow these steps:"
+          ],
+          "ul": [
+            "Pick three pallets. Choose a light one, a typical one and your worst case: the heaviest pallet or the one with the sharpest corners.",
+            "Record your baseline. Note the film weight, number of wraps and wrapping time per pallet with your current film.",
+            "Wrap and compare. Wrap the same pallets with compostable film. Start with your current wrap pattern, then adjust the stretch. More stretch means less film per pallet.",
+            "Check at 24 hours and at one week. Press the film, look for loose corners and see whether the load has shifted.",
+            "Run a transit trial. Ship five to ten wrapped pallets on a real lane and inspect them on arrival for tears, loose film and damaged cartons.",
+            "Hold some pallets in storage. Leave a few wrapped pallets where they normally wait, for as long as they normally wait.",
+            "Compare cost per pallet. Divide film cost by pallets wrapped, including any damage. Do not compare price per kg. Our guide to compostable bags price in India explains why.",
+            "Decide and document. Keep your results with the batch number and the CPCB certificate for the film."
+          ]
+        },
+        {
+          "p": [
+            "When you request samples, tell us your pallet size, load weight and whether you wrap by hand or machine. Packin Club sends samples and a quote within two business days."
+          ]
+        },
+        {
+          "h": "Compostable Stretch Film vs Conventional Pallet Wrap",
+          "p": [
+            "This table compares the two on the points that matter for a warehouse buyer. Conventional film is polyethylene and has a long track record, so be realistic about where it still leads."
+          ],
+          "table": {
+            "headers": [
+              "Factor",
+              "Compostable stretch film",
+              "Conventional stretch film"
+            ],
+            "rows": [
+              [
+                "Material",
+                "PLA and PBAT based blend, compostable to IS/ISO 17088",
+                "Polyethylene, usually LLDPE"
+              ],
+              [
+                "Thickness",
+                "17 to 25 microns",
+                "Several grades, often 12 to 25 microns"
+              ],
+              [
+                "Stretch",
+                "Up to 250%",
+                "Depends on grade; machine film stretches further than hand film"
+              ],
+              [
+                "Cling and load hold",
+                "Strong cling and load retention; test in your conditions",
+                "Strong, with a long track record"
+              ],
+              [
+                "Puncture resistance",
+                "Puncture resistant; use corner protection on sharp loads",
+                "Strong, with high-puncture grades available"
+              ],
+              [
+                "Storage life",
+                "12 months from manufacture, kept cool and dry",
+                "Generally longer and less sensitive to heat and humidity"
+              ],
+              [
+                "Outdoor and long storage",
+                "Not recommended",
+                "Better suited, including UV-stabilised grades"
+              ],
+              [
+                "End of life",
+                "Industrial composting where a facility accepts it",
+                "Landfill, or plastic recycling where collected"
+              ],
+              [
+                "Certification and rules",
+                "CPCB certificate and IS/ISO 17088 test report needed before sale",
+                "Plastic packaging rules and EPR duties apply"
+              ],
+              [
+                "Price",
+                "Usually higher per kg; compare cost per pallet",
+                "Lower per kg"
+              ],
+              [
+                "Best for",
+                "Indoor, short-cycle pallets and brands with plastic-reduction goals",
+                "All-weather, long-storage and heavy-duty use"
+              ]
+            ]
+          }
+        },
+        {
+          "p": [
+            "Stretch film is not the same as shrink film. Stretch film is pulled tight by hand or machine and holds by cling. Shrink film is wrapped loosely and pulled tight with heat in a tunnel. If you bundle multipacks or trays, Packin Club’s compostable shrink film has a shrink ratio of up to 70%, comes in 19 to 30 microns and is designed for standard shrink tunnels."
+          ]
+        },
+        {
+          "h": "Packin Club Compostable Stretch Film: Specifications at a Glance",
+          "table": {
+            "headers": [
+              "Specification",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Roll width",
+                "250 mm and 500 mm"
+              ],
+              [
+                "Thickness",
+                "17 to 25 microns"
+              ],
+              [
+                "Stretch",
+                "Up to 250%"
+              ],
+              [
+                "Grades",
+                "Hand and machine"
+              ],
+              [
+                "Shelf life",
+                "12 months from the date of manufacture, stored cool and dry"
+              ],
+              [
+                "End of life",
+                "Returns to soil within 240 days in industrial composting"
+              ],
+              [
+                "Minimum order",
+                "100 kg per specification"
+              ],
+              [
+                "Samples and quote",
+                "Within two business days"
+              ]
+            ]
+          }
+        },
+        {
+          "p": [
+            "Packin Club’s compostable stretch film is part of our industrial packaging range, alongside shrink film and electrical wire wrap. Request a quote with your pallet size and wrapping method, and we will advise the grade and roll width."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does compostable stretch film work for pallet wrapping?",
+          "a": "Yes, for many pallets. It holds loads through indoor warehousing and normal domestic transit. Heavy loads with sharp edges, outdoor storage and long hot, humid freight need a trial first."
+        },
+        {
+          "q": "Is compostable stretch film as strong as normal stretch film?",
+          "a": "It is made for similar cling and load retention, with stretch up to 250% and puncture resistance. Conventional film still has the edge for outdoor and long-term storage, so test the compostable film on your own loads."
+        },
+        {
+          "q": "What is compostable stretch film made of?",
+          "a": "Usually a blend of PBAT and PLA with additives. PBAT gives flexibility and stretch, and PLA adds stiffness. Check the CPCB certificate and the IS/ISO 17088 test report for the exact film you are buying."
+        },
+        {
+          "q": "How much compostable stretch film do I need per pallet?",
+          "a": "It depends on pallet size, load weight and wrap pattern. More stretch means less film per pallet, so weigh the film used per pallet during your trial. Share your pallet size and load weight and we will advise."
+        },
+        {
+          "q": "What is the difference between stretch film and shrink film?",
+          "a": "Stretch film is pulled tight around a load by hand or machine and holds by cling, which suits pallets. Shrink film is wrapped loosely and pulled tight with heat in a tunnel, which suits multipacks and trays."
+        },
+        {
+          "q": "Can compostable stretch film be used in a machine wrapper?",
+          "a": "Yes. A machine grade is available. Settings tuned for conventional film may need adjusting, so run a trial on your own wrapper before a production order."
+        },
+        {
+          "q": "What are the minimum order and shelf life?",
+          "a": "The minimum order is 100 kg per specification. Unused rolls have a shelf life of 12 months from the date of manufacture and should be stored in a cool, dry place."
+        },
+        {
+          "q": "How do I dispose of used compostable stretch film?",
+          "a": "Send it to an industrial composter that accepts compostable film where one is available. Do not put it into plastic recycling. For warehouse waste, arrange a collection route before you switch."
+        }
+      ]
+    },
+    {
+      "title": "Compostable Packaging in India 2027: Rules, Costs, Trends",
+      "slug": "compostable-packaging-india-2027",
+      "cat": "Business",
+      "keyword": "compostable packaging India 2027",
+      "secondaryKeywords": [
+        "compostable packaging trends India",
+        "compostable packaging market India",
+        "India biodegradable packaging market 2027",
+        "compostable packaging rules India 2027",
+        "compostable packaging cost India",
+        "compostable packaging demand India",
+        "compostable packaging outlook 2027",
+        "certified compostable packaging India",
+        "compostable packaging suppliers India",
+        "plastic alternative packaging India 2027"
+      ],
+      "searchIntent": "Informational and commercial planning, packaging buyers and brand teams sizing the compostable market and planning 2027 purchases",
+      "date": "2026-11-30",
+      "readMins": 10,
+      "author": "Vikas Jha",
+      "excerpt": "A buyer’s view of compostable packaging in India in 2027: the market estimate, five forces shaping demand, what to budget for, and a checklist for choosing a supplier you can trust.",
+      "metaTitle": "Compostable Packaging India 2027: Rules, Costs, Trends",
+      "metaDescription": "Compostable packaging in India 2027: the market estimate, five forces driving demand, cost planning and a supplier checklist for packaging buyers.",
+      "imageAlt": "Packin Club graphic titled Compostable Packaging in India 2027: Rules, Costs, Trends",
+      "imageFilename": "compostable-packaging-india-2027.webp",
+      "quickAnswer": "Compostable packaging in India in 2027 is shaped by tighter plastic rules, certificate-first buying, and growing quick commerce, D2C and hospitality demand. One paid forecast puts India’s wider biodegradable packaging market at about USD 4,056 million in 2027, up 4.7%. Check CPCB certificates, budget cost per pack rather than price per kg, and trial samples first.",
+      "pullQuote": "In 2027, the buyer who wins is the one who asks for the certificate first and the price second.",
+      "pullAfter": 5,
+      "internalLinks": [
+        {
+          "anchor": "what compostable packaging is",
+          "targetSlug": "what-is-compostable-packaging"
+        },
+        {
+          "anchor": "compostable vs biodegradable",
+          "targetSlug": "compostable-vs-biodegradable-packaging-what-s-the-real-difference"
+        },
+        {
+          "anchor": "Plastic Waste Management Rules 2026",
+          "targetSlug": "plastic-waste-management-rules-2026-packaging-checklist"
+        },
+        {
+          "anchor": "CPCB certificate",
+          "targetSlug": "what-is-cpcb-certificate-for-compostable-packaging"
+        },
+        {
+          "anchor": "CIPET certification",
+          "targetSlug": "what-is-cipet-certification-for-compostable-packaging"
+        },
+        {
+          "anchor": "compostable packaging for quick commerce and dark stores",
+          "targetSlug": "compostable-packaging-for-quick-commerce-and-dark-stores"
+        },
+        {
+          "anchor": "compostable stretch film",
+          "targetSlug": "compostable-stretch-film-india"
+        }
+      ],
+      "pageLinks": [
+        {
+          "anchor": "Ken Research",
+          "href": "https://www.kenresearch.com/industry-reports/india-biodegradable-packaging-market",
+          "external": true
+        },
+        {
+          "anchor": "certifications page",
+          "href": "certifications.html"
+        },
+        {
+          "anchor": "compostable courier bags",
+          "href": "products/compostable-courier-bags-mailers.html"
+        },
+        {
+          "anchor": "products page",
+          "href": "products.html"
+        },
+        {
+          "anchor": "Request a quote",
+          "href": "contact.html"
+        }
+      ],
+      "externalReferences": [
+        "Ken Research, India Biodegradable Packaging Market Size, Share & Forecast, 2026-2031 (paid report; public summary page, August 2026)",
+        "Ministry of Environment, Forest and Climate Change, Plastic Waste Management (Amendment) Rules, 2026 (G.S.R. 237(E), 31 March 2026)",
+        "CPCB, Compostable Plastic E-Certification portal",
+        "Brihanmumbai Municipal Corporation, tender for supply of compostable bags to hospitals (2024)"
+      ],
+      "takeaways": [
+        "One paid forecast estimates India’s biodegradable packaging market at about USD 4,056 million in 2027, up 4.7%. It is an estimate, and it includes fibre packaging as well as compostable plastic.",
+        "Five forces drive 2027 demand: rules, certification-led buying, quick commerce, D2C brands and hospitality.",
+        "Compostable plastic sits in Category IV under the 2026 rules and needs a CPCB certificate and IS/ISO 17088 conformity.",
+        "Budget cost per pack, plan for shelf life and end of life, and label claims with care.",
+        "Choose suppliers who show the CPCB certificate and a test report for the exact product before they show a price."
+      ],
+      "body": [
+        {
+          "p": [
+            "Compostable packaging in India is moving from a niche choice to a line in the procurement plan. The rules on plastic packaging are tighter, buyers are asking for paperwork, and the fastest-growing channels, from quick commerce to cloud kitchens, use huge numbers of small packs.",
+            "This guide is a buyer’s view of 2027. It covers how big the market is, five forces shaping demand, what to plan and budget for, and how to choose a supplier. If the term is new to you, start with our guide to what compostable packaging is.",
+            "A note on sources. Market figures here are estimates from a third-party research report, not measurements. Rules are summarised in plain language and are not legal advice. Check the original documents before you act on any single number."
+          ]
+        },
+        {
+          "h": "2027 Market Snapshot: How Big Is Compostable Packaging in India?",
+          "p": [
+            "India has no official count of compostable packaging sales. The closest public figure comes from a paid industry report. Ken Research estimates India’s biodegradable packaging market at about USD 4,056 million in 2027, up 4.7% from about USD 3,874 million in 2026. It forecasts USD 4,930 million by 2031, a growth rate of about 4.9% a year from 2026. Treat these as estimates from a paid report. Packin Club has read the public summary page only and has not verified the numbers independently."
+          ],
+          "table": {
+            "headers": [
+              "Year",
+              "Estimated market size (USD million)",
+              "Growth"
+            ],
+            "rows": [
+              [
+                "2025",
+                "3,700",
+                "+5.35%"
+              ],
+              [
+                "2026",
+                "3,874",
+                "+4.7%"
+              ],
+              [
+                "2027",
+                "4,056",
+                "+4.7%"
+              ],
+              [
+                "2031",
+                "4,930",
+                "About 4.9% a year from 2026"
+              ]
+            ]
+          }
+        },
+        {
+          "p": [
+            "Two details help you read the number. First, the report counts biodegradable packaging in a wide sense: paper and paperboard, molded fibre and bagasse, natural polymer films and certified compostable bioplastics. Fibre-based formats make up most of it, about 76.5% in 2025, and compostable bioplastics about 13.5%. The compostable plastic bags, mailers and films that Packin Club makes are therefore a smaller, faster-moving slice of the total.",
+            "Second, the growth is steady rather than explosive. The report ties that to price sensitivity and limited industrial composting access, while expecting compostable films, courier mailers and food packs to grow faster than the whole."
+          ]
+        },
+        {
+          "h": "Five Forces Shaping Compostable Packaging in India in 2027",
+          "p": [
+            "Five forces explain most of the demand you will see next year. Each has its own section below."
+          ]
+        },
+        {
+          "h": "Force 1: Rules and Enforcement",
+          "p": [
+            "India notified the Plastic Waste Management (Amendment) Rules, 2026 on 31 March 2026. They set recycled-content minimums for plastic packaging, let registered environment auditors verify EPR claims, and keep compostable plastic in Category IV, which needs CPCB certification. The next financial year starts on 1 April 2027, so many buyers will be mapping their packs to categories during 2027. Our checklist on the Plastic Waste Management Rules 2026 explains the steps.",
+            "Compostable plastic must meet IS/ISO 17088 and carry the label “Compostable only under industrial composting”. The single-use plastic ban also continues to apply to identified items, and enforcement is real: the Ken Research summary cites more than 8.6 lakh inspections since July 2022."
+          ]
+        },
+        {
+          "h": "Force 2: Certification-Led Buying",
+          "p": [
+            "Buyers now ask to see the certificate before they ask for the price. In India that means a CPCB certificate and an IS/ISO 17088 test report from CIPET or another laboratory that CPCB recognises. Our guide to CIPET certification explains the report, and our certifications page shows how Packin Club’s documents fit together.",
+            "Institutional buyers write this into tenders. A 2024 Brihanmumbai Municipal Corporation tender for hospital compostable bags named CIPET laboratories as a source of test reports. Brands that sell abroad may add EN 13432 or TÜV Austria on top. The Ken Research summary also expects profit to shift toward certified, application-specific packaging and away from generic substitutes."
+          ]
+        },
+        {
+          "h": "Force 3: Quick Commerce and Dark Stores",
+          "p": [
+            "Dark stores pack a steady stream of small orders, and every order leaves in a bag. That makes quick commerce one of the most packaging-hungry formats in India. Compostable carry bags and grocery bags, including the roll formats, suit a picking line, but only if tear strength, seal and speed pass a trial. Our guide to compostable packaging for quick commerce and dark stores shows how to run that trial."
+          ]
+        },
+        {
+          "h": "Force 4: D2C and E-commerce Brands",
+          "p": [
+            "D2C brands use packaging as a visible sustainability signal. Mailers are the entry point because they are easy to test and the customer sees them first. Many brands start with one mailer family and then add carry bags, pouches and garment covers. The Ken Research summary expects bags, mailers, and flexible films and pouches to be among the faster-growing formats.",
+            "If you are planning a move, our 30-day plan for D2C brands walks through the steps, and our courier bag sizes chart helps you pick the right size. You can see the range on the page for compostable courier bags."
+          ]
+        },
+        {
+          "h": "Force 5: Hospitality and Food Service",
+          "p": [
+            "Restaurants, cloud kitchens, hotels and caterers need packaging that handles grease, heat and leaks, and their customers see the packaging first. Food and beverage is the biggest demand layer in the Ken Research view, which sizes the Indian food and beverage packaging market at about USD 38.3 billion in 2025.",
+            "Compostable pouches, cling film and cups all have a place here. Our guide for restaurants and cloud kitchens lists what to test, and our article on aqueous coated paper cups shows how to check whether a cup is really compostable."
+          ]
+        },
+        {
+          "h": "What Buyers Should Plan for in 2027",
+          "p": [
+            "Compostable packaging is a good fit for many uses, but it is not a like-for-like swap. These are the points to plan for:"
+          ],
+          "ul": [
+            "Budget cost per pack, not price per kg. Compostable material usually costs more than ordinary plastic, but thickness, size, print and volume change the gap. See compostable bags price in India for how to compare.",
+            "Plan minimums and lead times. Packin Club’s minimum order is 100 kg per specification, and samples and a quote follow within two business days. Printed orders also need artwork time.",
+            "Respect shelf life. Compostable film can age faster than conventional film. Ask each supplier for the shelf life in writing. Packin Club’s stretch and shrink films are rated at 12 months from manufacture.",
+            "Plan the end of life. Compostable packaging only delivers its benefit if it reaches a composter, and industrial composting capacity is still limited. Arrange collection or give customers clear disposal instructions.",
+            "Write labels with care. Use “Compostable only under industrial composting”. Avoid “biodegradable” and “eco-friendly” on their own. Read compostable vs biodegradable, and learn how to spot greenwashing.",
+            "Keep a document file. Keep the CPCB certificate, the test report, batch details and your own trial results for each product in one folder. Auditors and large buyers will ask for it.",
+            "Look beyond bags. Industrial users can now trial compostable stretch film for pallets, but should read the performance limits first."
+          ]
+        },
+        {
+          "h": "Supplier Checklist for 2027",
+          "p": [
+            "Use this table when you compare suppliers. A good supplier answers every row quickly and in writing."
+          ],
+          "table": {
+            "headers": [
+              "Check",
+              "What good looks like"
+            ],
+            "rows": [
+              [
+                "CPCB certificate",
+                "A certificate number and validity date that match CPCB’s published list, for the right company and plant"
+              ],
+              [
+                "Test report",
+                "An IS/ISO 17088 report from CIPET or another recognised laboratory that names the product and thickness"
+              ],
+              [
+                "Trader or maker",
+                "If a trader, the certified maker’s authorisation letter"
+              ],
+              [
+                "Labels",
+                "The certificate number, a QR code and the line “Compostable only under industrial composting” on the pack"
+              ],
+              [
+                "Samples",
+                "Free or paid samples before the order, with room to test tear strength, seal and drop"
+              ],
+              [
+                "Commercial terms",
+                "Minimum order, lead time and price validity in writing"
+              ],
+              [
+                "Shelf life",
+                "A stated shelf life and storage instructions for each product"
+              ],
+              [
+                "Printing",
+                "Print options and food-safe inks if your pack touches food"
+              ],
+              [
+                "Claims",
+                "No “biodegradable” or “eco-friendly” claims without proof"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Where Packin Club Fits",
+          "p": [
+            "Packin Club is a Delhi-based supplier of certified compostable packaging, founded in 2024. We supply 24 products to businesses, from bags, courier mailers and pouches to films, cups and mulch film, in bulk with a minimum order of 100 kg per specification. Products are made to IS 17088 and hold CPCB certification. For industrial users, our compostable stretch film is made for pallet wrapping.",
+            "Browse the full range on our products page, or Request a quote and tell us what you pack. We send samples and a quote within two business days."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How big is the compostable packaging market in India in 2027?",
+          "a": "There is no official figure. One paid report from Ken Research estimates India’s biodegradable packaging market at about USD 4,056 million in 2027, up 4.7% on 2026. That figure includes fibre-based packaging as well as compostable plastics, so compostable bags and films are a smaller share."
+        },
+        {
+          "q": "Is compostable packaging growing in India?",
+          "a": "Estimates point to steady growth. The same report forecasts about 4.9% a year from 2026 to 2031 and expects compostable films, mailers, bags and pouches to grow faster than the whole market. Price sensitivity and limited industrial composting capacity hold growth back."
+        },
+        {
+          "q": "What rules apply to compostable packaging in India in 2027?",
+          "a": "Compostable plastic carry bags and commodities need a CPCB certificate before sale, must meet IS/ISO 17088 and must carry the label “Compostable only under industrial composting”. The Plastic Waste Management (Amendment) Rules, 2026 keep compostable plastic in Category IV. This is general information, not legal advice."
+        },
+        {
+          "q": "Is compostable packaging more expensive than plastic?",
+          "a": "Usually yes per kg, though the gap per pack depends on thickness, size, print and volume. Compare cost per pack, including damage and compliance, rather than price per kg."
+        },
+        {
+          "q": "What are the main compostable packaging trends in India?",
+          "a": "Certification-led buying, rising demand from quick commerce, D2C brands and food service, mailers and bags leading adoption, and more attention to honest labels and end-of-life collection."
+        },
+        {
+          "q": "How do I choose a compostable packaging supplier in India?",
+          "a": "Ask for the CPCB certificate and the IS/ISO 17088 test report for the exact product, check them, request samples, and get minimum order, lead time and shelf life in writing."
+        },
+        {
+          "q": "What must a compostable pack say on its label in India?",
+          "a": "The rules require the line “Compostable only under industrial composting”. Packs should also carry the CPCB certificate number. Avoid unqualified words such as “eco-friendly” or “biodegradable”."
+        },
+        {
+          "q": "Is compostable packaging the same as biodegradable packaging?",
+          "a": "No. Compostable packaging must pass a standard, IS/ISO 17088 in India, and break down within set times under industrial composting. “Biodegradable” has no such test and can be a vague claim."
+        }
+      ]
+    }
+
  ];
   // category brand colour for hero blocks
   var CAT_BG = {
@@ -4023,7 +4904,10 @@
     'compostable-packaging-for-quick-commerce-and-dark-stores': 'thumbnail_blog/compostable-packaging-for-quick-commerce-and-dark-stores.webp',
     'compostable-bags-price-in-india': 'thumbnail_blog/compostable-bags-price-in-india.webp',
     'compostable-garbage-bags-india': 'thumbnail_blog/compostable-garbage-bags-india.webp',
-    'how-to-switch-to-compostable-packaging': 'thumbnail_blog/how-to-switch-to-compostable-packaging.webp'
+    'how-to-switch-to-compostable-packaging': 'thumbnail_blog/how-to-switch-to-compostable-packaging.webp',
+    'what-is-cipet-certification-for-compostable-packaging': 'thumbnail_blog/what-is-cipet-certification-for-compostable-packaging.webp',
+    'compostable-stretch-film-india': 'thumbnail_blog/compostable-stretch-film-india.webp',
+    'compostable-packaging-india-2027': 'thumbnail_blog/compostable-packaging-india-2027.webp'
   };
   POSTS.forEach(function (p) {
     p.slug = p.slug || slug(p.title);
