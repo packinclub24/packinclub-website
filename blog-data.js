@@ -4861,7 +4861,493 @@
           "a": "No. Compostable packaging must pass a standard, IS/ISO 17088 in India, and break down within set times under industrial composting. “Biodegradable” has no such test and can be a vague claim."
         }
       ]
+    },
+
+{
+  title: 'Plastic-Free Prasadam Packaging for Temples and Festivals',
+  slug: 'compostable-prasadam-pouches-temples-festivals',
+  cat: 'Guides',
+  keyword: 'compostable prasadam pouches',
+  secondaryKeywords: [
+    'plastic free temple packaging',
+    'eco-friendly prasad packaging',
+    'prasadam packaging India',
+    'compostable prasad pouch bulk',
+    'temple prasad packaging',
+    'plastic ban temples prasad',
+    'compostable pouches for temples',
+    'festival prasadam packaging',
+    'food safe prasadam pouch',
+    'plastic free prasadam'
+  ],
+  searchIntent: 'Commercial and informational, targets temple trusts, prasadam vendors and festival organisers moving away from plastic',
+  date: '2026-12-04',
+  readMins: 9,
+  author: 'Vikas Jha',
+  excerpt: 'Temples across India are moving away from plastic for prasadam. Here is why, what food-contact safety means for a pouch, how to read the specs, and how to plan bulk orders before festival season.',
+  metaTitle: 'Compostable Prasadam Pouches for Temples',
+  metaDescription: 'Compostable prasadam pouches for temples and festivals: why temples are going plastic-free, food-contact safety, pouch specs and bulk planning.',
+  imageAlt: 'Packin Club compostable prasadam pouches holding sweets, for plastic-free temple prasadam packaging',
+  imageFilename: 'compostable-prasadam-pouches-temples-festivals.webp',
+  quickAnswer: 'Compostable prasadam pouches are food-contact safe pouches that replace plastic bags for temple offerings and break down in industrial composting. Choose the size from your portion, a thickness between 20 and 35 microns, and test oily sweets first. Check the certificate, plan bulk orders well before festival season, and confirm your state’s current plastic rules.',
+  pullQuote: 'A prasadam pouch should be clean, dignified and certified, and it should leave no plastic behind.',
+  pullAfter: 3,
+  internalLinks: [
+    { anchor: 'single-use plastic ban', targetSlug: 'india-s-single-use-plastic-ban-a-practical-compliance-guide-for-businesses' },
+    { anchor: 'Plastic Waste Management Rules 2026', targetSlug: 'plastic-waste-management-rules-2026-packaging-checklist' },
+    { anchor: 'CPCB certificate', targetSlug: 'what-is-cpcb-certificate-for-compostable-packaging' },
+    { anchor: 'home vs industrial composting', targetSlug: 'home-composting-vs-industrial-composting-what-you-need-to-know' },
+    { anchor: 'compostable bags price in India', targetSlug: 'compostable-bags-price-in-india' },
+    { anchor: 'compostable packaging in India in 2027', targetSlug: 'compostable-packaging-india-2027' }
+  ],
+  pageLinks: [
+    { anchor: 'compostable prasadam pouches', href: 'products/compostable-prasadam-pouches.html' },
+    { anchor: 'temple packaging range', href: 'compostable-temple-packaging.html' },
+    { anchor: 'certifications page', href: 'certifications.html' },
+    { anchor: 'Blissful Hygienic Offering to God', href: 'https://fssai.gov.in/upload/uploadfiles/files/BHOG_NufFoods_Spectrum_03_05_2021.pdf', external: true },
+    { anchor: 'food packaging', href: 'products.html?cat=horeca' },
+    { anchor: 'Request a quote', href: 'contact.html' }
+  ],
+  externalReferences: [
+    'Deccan Herald / PTI, Meghalaya High Court bans single-use plastic in temples and shops across the state (August 2024)',
+    'Sambad English, Odisha bans single-use plastic in temple premises as SPCB rolls out new norms',
+    'New Indian Express (as reported), Andhra Pradesh single-use plastic ban at over 120 temples',
+    'FSSAI, Project BHOG (Blissful Hygienic Offering to God), Eat Right India',
+    'Free Press Journal, Nashik-Trimbakeshwar Simhastha Kumbh Mela 2026-2027 dates',
+    'India TV News, Haridwar Ardh Kumbh 2027, Akhara Parishad Shahi Snan schedule',
+    'Packin Club product specifications, Compostable Prasadam Pouches'
+  ],
+  takeaways: [
+    'Courts, state governments and pollution control boards are ending single-use plastic in and around temples, so prasadam packaging is moving to compostable options. Rules differ by state, so check the current order for yours.',
+    'A prasadam pouch must be food-contact safe and certified to IS 17088 and CPCB. Ask for the certificate number, validity date and food-contact documents.',
+    'Pouches run from 4"×6" to 8"×10" in 20 to 35 microns, with a side seal, an optional zip and up to 8-colour food-grade printing. Test oily sweets before you order in volume.',
+    'Industrial composting only: do not promise home composting. The label reads “Compostable only under industrial composting”.',
+    'Minimum order is 100 kg per specification, so plan festival stock by weight, confirm lead time with your quote, and order samples early.'
+  ],
+  body: [
+    {
+      p: [
+        'For devotees, a visit is not complete without prasadam. Yet in many temples the sweets, dry fruit and offerings that reach devotees still travel in thin plastic bags, and those bags end up in drains, fields and riverbanks around the temple.',
+        'This guide is for temple trusts, prasadam vendors and festival organisers who want to move to compostable prasadam pouches. It covers why temples are switching, what food-contact safety means, how to read the pouch specifications, and how to plan bulk orders before festival season.',
+        'A note on rules. Plastic rules for temples differ by state and change over time. The examples below come from news reports, so check the current order for your temple’s state before you decide.'
+      ]
+    },
+    {
+      h: 'Why Temples Are Switching Away From Plastic',
+      p: [
+        'Temple plastic rules are coming from courts, state governments and pollution control boards, and they point the same way: no single-use plastic in or around the premises. Recent reports include:'
+      ],
+      ul: [
+        'Meghalaya. The High Court banned single-use plastic in temples and shops across the state in August 2024.',
+        'Odisha. The State Pollution Control Board’s order stops devotees from carrying offerings in plastic, and bars single-use plastic for puja items, prasad distribution and serving food. Vendors are told to use options such as leaf containers and bamboo baskets.',
+        'Andhra Pradesh. A government order bans single-use plastic items, including bags, bottles, plates and cups, at more than 120 prominent temples.',
+        'Earlier orders. Courts in Madras and Hyderabad have issued similar directions to temple authorities in recent years.'
+      ]
+    },
+    {
+      p: [
+        'For a temple, the practical question is what to hand devotees instead. Leaf containers and cloth bags suit some offerings, but sweets, dry fruit and packed prasadam still need a sealed, hygienic pack. That is where a compostable pouch fits.',
+        'The wider rules matter too. Our guide to India’s single-use plastic ban explains the national picture, and our Plastic Waste Management Rules 2026 checklist covers what changed this year.'
+      ]
+    },
+    {
+      h: 'Food-Contact Safety for Prasadam',
+      p: [
+        'Prasadam is food. The pouch has to be food-contact safe, and the temple handling it has its own food-safety duties.'
+      ],
+      ul: [
+        'Food-contact safe material. Packin Club lists its prasadam pouch as food-contact safe and prints with food-grade inks. Ask for the food-contact documents for the exact pouch you plan to use.',
+        'Certification. The pouch should be made to IS 17088 and be CPCB certified. Ask for the certificate number and validity date, and read our CPCB certificate guide to verify them.',
+        'Temple food safety. FSSAI runs Project BHOG, short for Blissful Hygienic Offering to God, to improve the safety and hygiene of prasad and langar at places of worship. Reports say it expects prasad preparation and packaging to meet food-safety norms, so ask your local food safety officer which licence or registration applies to you.',
+        'Oily items. Ghee-based sweets can be oily. Test samples with your real prasadam before you order in volume.',
+        'Storage. Keep unused pouches in a cool, dry place. Shelf life is 12 months from the date of manufacture.'
+      ]
+    },
+    {
+      p: [
+        'This guide is general information, not legal advice. Confirm licences, registrations and packaging rules with your local food safety authority.'
+      ]
+    },
+    {
+      h: 'Compostable Prasadam Pouches: Specifications and Sizes',
+      p: [
+        'These are the ranges for Packin Club’s pouches. Confirm the exact size and thickness for your sweets when you request samples.'
+      ],
+      table: {
+        headers: ['Specification', 'Range', 'What it means for you'],
+        rows: [
+          ['Sizes', '4"×6" to 8"×10"', 'Smaller pouches suit daily darshan, larger ones suit festivals and boxed servings'],
+          ['Thickness', '20 to 35 microns', 'The lower end suits dry items, the higher end suits heavier or sharper contents'],
+          ['Seal', 'Side seal, optional zip', 'Heat-seal it or fold it closed, depending on how you pack'],
+          ['Printing', 'Up to 8 colours, food-grade flexographic inks', 'Your temple name, motifs and festival branding'],
+          ['Material', 'Corn-starch, PLA and PBAT compostable blend', 'Made for industrial composting, not home composting'],
+          ['Compostability', 'Returns to soil within 240 days in industrial composting', 'Our specification, under industrial composting conditions'],
+          ['Shelf life', '12 months from date of manufacture', 'Order for the season, not for years'],
+          ['Minimum order', '100 kg per specification', 'Plan stock by weight, not only by count']
+        ]
+      }
+    },
+    {
+      p: [
+        'Choose the size from the portion you hand out. A handful of sweets fits a small pouch, and a boxed serving needs a larger pouch with room to seal. Our certifications page lists the approvals behind the range.'
+      ]
+    },
+    {
+      h: 'How to Choose the Right Size and Thickness',
+      ul: [
+        'List what you give out. Note each item, such as laddu, dry fruit, rice or sweets, and its usual portion.',
+        'Match the pouch to the portion. Leave room to seal, and avoid a pouch much larger than the portion, because extra film wastes money.',
+        'Pick the thickness by contents. Use the lower end for dry items and the higher end for heavier or sharper contents. For oily sweets, test first.',
+        'Decide how you will close it. A side seal with an optional zip works for heat-sealing or fold-closing.',
+        'Print your identity. Add the temple name and motifs. Up to 8 colours are possible.',
+        'Order samples and run a real test. Fill, seal, carry and hold the pouch for a few hours before you commit.'
+      ]
+    },
+    {
+      h: 'Common Mistakes When Switching Prasadam Packaging',
+      ul: [
+        'Choosing a pouch that is too large. Extra film wastes money, and loose contents shift and strain the seal.',
+        'Skipping the oily-sweet test. Ghee-based sweets can behave differently from dry ones, so test before you order in volume.',
+        'Promising home composting. The label says industrial composting only, and devotees should not be told otherwise.',
+        'Ordering too late. Printing and production need time, and festival demand does not wait.',
+        'Not checking the certificate. Ask for the number, validity date and food-contact documents before you pay.',
+        'Forgetting the team. Volunteers who pack and hand out prasadam need to know how to seal, stack and store the pouches.'
+      ]
+    },
+    {
+      h: 'What Happens to the Pouch After Use',
+      p: [
+        'Compostable prasadam pouches break down in industrial composting, not in a temple garden pile. Where an industrial composting facility is available, used pouches can go to composting together with food offerings. Industrial composting may not be available in every area, so check locally.',
+        'Do not promise home composting to devotees. Indian rules require the label “Compostable only under industrial composting”. Our guide to home vs industrial composting explains the difference, and why it matters for what you say on the pouch.'
+      ]
+    },
+    {
+      h: 'Bulk Planning for Festival Season',
+      p: [
+        'Temples run on a calendar, and festival demand arrives in a short window. Plan backwards from the date.'
+      ],
+      ul: [
+        'Count your footfall. Estimate servings on a normal day and on your busiest days, using last year’s numbers.',
+        'Convert servings to weight. The minimum order is 100 kg per specification, so ask us for the number of pouches per kg for your size and thickness.',
+        'Order samples first. Samples and a quote reach you within two business days.',
+        'Approve artwork early. Printing in up to 8 colours needs artwork approval before production.',
+        'Confirm lead time with your quote. Production and printing time is confirmed with your quote, so ask early and count back from the festival date.'
+      ]
+    },
+    {
+      p: [
+        'As a rough guide, at 25 microns a flat 4"×6" pouch weighs about 1 g, so 100 kg is roughly 100,000 pouches. A flat 8"×10" pouch weighs about 3.2 g, so 100 kg is roughly 31,000. These figures assume a material density of 1.25 g/cm³ and ignore seal margins and zips, so ask for the weight of your exact pouch. Our guide to compostable bags price in India shows the weight maths in full.'
+      ]
+    },
+    {
+      h: '2027 Pilgrimage Dates to Plan Around',
+      p: [
+        'Big pilgrimage events stretch supply chains, so it helps to know them early. Dates are reported by news outlets and can change, so confirm them with the official authorities before you plan stock. For the bigger planning picture, read our guide to compostable packaging in India in 2027.'
+      ],
+      ul: [
+        'Nashik-Trimbakeshwar Simhastha Kumbh Mela. It began with the flag-hoisting ceremony on 31 October 2026, and reports put the main bathing dates between July and September 2027. Exact snan dates vary between sources, so check the Maharashtra government’s schedule.',
+        'Haridwar Ardh Kumbh. The Akhil Bharatiya Akhara Parishad has proposed the first Shahi Snan for 6 March 2027, on Mahashivratri. Confirm the current dates with the Uttarakhand authorities.'
+      ]
+    },
+    {
+      h: 'Which Compostable Prasadam Pouches and Other Products Suit a Temple?',
+      p: [
+        'Most temples start with prasadam pouches and then add a few supporting products. Here is how we group them:'
+      ],
+      ul: [
+        'Prasadam and offerings: compostable prasadam pouches from 4"×6" to 8"×10" for sweets, dry fruit and packed prasadam.',
+        'Dry goods at temple shops: compostable pouches for rice, pulses and other dry items.',
+        'Counters and shops: compostable carry bags for devotees who buy items at the temple shop.',
+        'Kitchens and waste: compostable cling film for food storage and compostable garbage bags for kitchen and bin waste.'
+      ]
+    },
+    {
+      h: 'Get Samples and a Quote',
+      p: [
+        'Tell us the type of prasadam, the serving size and how many servings you distribute. We will send samples and a quote within two business days. The minimum order is 100 kg per specification, and you can see the full temple packaging range on our category page. Request a quote and we will match the pouch to your prasadam and to any other food packaging you hand out.'
+      ]
     }
+  ],
+  faqs: [
+    {
+      q: 'What are compostable prasadam pouches?',
+      a: 'They are food-contact safe pouches that replace plastic bags for temple prasadam and offerings. They are made from a compostable blend and break down in industrial composting, so temples can hand out prasadam without adding plastic waste.'
+    },
+    {
+      q: 'Are compostable prasadam pouches food-safe?',
+      a: 'Packin Club lists its prasadam pouch as food-contact safe and prints with food-grade inks. Ask for the food-contact documents for the exact pouch you plan to use, and confirm licences and registrations with your local food safety authority.'
+    },
+    {
+      q: 'Is a compostable pouch the same as a biodegradable plastic bag?',
+      a: 'No. Compostable means the pouch is tested to break down in managed industrial composting, and it carries a certificate and a label. “Biodegradable” is a loose claim with no such test behind it. Ask for the IS 17088 report and CPCB certificate instead of trusting the word.'
+    },
+    {
+      q: 'How do I check a prasadam pouch supplier’s certificate?',
+      a: 'Ask for the CPCB certificate number, validity date and IS 17088 test report, then match the supplier and product against CPCB’s published list. Also ask for the food-contact documents, and check that the pouch carries the certificate details and the industrial-composting label.'
+    },
+    {
+      q: 'What sizes, thickness and printing are available?',
+      a: 'Sizes run from 4"×6" to 8"×10", and thickness from 20 to 35 microns. The lower end suits dry items and the higher end suits heavier or sharper contents. Temple branding can be printed in up to 8 colours with food-grade inks. Share your portion and artwork and we confirm the details.'
+    },
+    {
+      q: 'Can the pouch hold oily sweets such as ghee-based laddu?',
+      a: 'Test samples with your real sweets before you order in volume. Oily contents can behave differently from dry ones, and the higher end of the thickness range suits heavier or sharper contents. Fill, seal and hold a few pouches for several hours to see how they cope.'
+    },
+    {
+      q: 'Do temples have to stop using plastic for prasad?',
+      a: 'Courts, state governments and pollution control boards in several states have banned single-use plastic in and around temples, according to news reports. Rules differ by state and change, so check the current order for your temple’s state.'
+    },
+    {
+      q: 'Are the pouches home compostable?',
+      a: 'No. They are made for industrial composting, and the label reads “Compostable only under industrial composting”. Where an industrial facility is available, used pouches can go to composting with food offerings. Do not promise home composting to devotees.'
+    },
+    {
+      q: 'What is the minimum order for prasadam pouches?',
+      a: 'The minimum order is 100 kg per specification. As a rough guide, that is about 100,000 flat 4"×6" pouches or about 31,000 flat 8"×10" pouches at 25 microns. Ask us for the weight of your exact pouch.'
+    },
+    {
+      q: 'How early should we order before a festival?',
+      a: 'Order as early as you can. Samples and a quote reach you within two business days, and production and printing lead time is confirmed with your quote. Count back from the festival date and keep room for artwork approval.'
+    }
+  ]
+},
+
+{
+  title: 'EN 13432 vs IS 17088: Exporting Compostable Packaging From India',
+  slug: 'en-13432-vs-is-17088-exporting-compostable-packaging',
+  cat: 'Certification',
+  keyword: 'EN 13432 vs IS 17088',
+  secondaryKeywords: [
+    'compostable packaging export India',
+    'TÜV Austria compostable certificate',
+    'IS 17088 vs EN 13432 difference',
+    'EN 13432 certification India',
+    'OK compost INDUSTRIAL',
+    'Seedling logo EN 13432',
+    'EU PPWR compostable packaging',
+    'export compostable bags to Europe',
+    'EN 13432 certified bags',
+    'compostable packaging EU buyers'
+  ],
+  searchIntent: 'Informational and commercial, targets Indian exporters and EU buyers comparing compostable standards',
+  date: '2026-12-03',
+  readMins: 10,
+  author: 'Vikas Jha',
+  excerpt: 'EN 13432 and IS 17088 test compostable packaging in a similar way but belong to different markets. Here is how they compare, what EU buyers ask for, and how to prepare your certificates before you export.',
+  metaTitle: 'EN 13432 vs IS 17088: Export Guide for India',
+  metaDescription: 'EN 13432 vs IS 17088 explained for exporters: what each standard tests, how they differ, what EU buyers ask for and the EU packaging rules to check.',
+  imageAlt: 'Packin Club graphic comparing EN 13432 vs IS 17088 compostable packaging standards for export',
+  imageFilename: 'en-13432-vs-is-17088-exporting-compostable-packaging.webp',
+  quickAnswer: 'In EN 13432 vs IS 17088, the first is Europe’s standard for compostable packaging and the second is India’s standard for compostable plastics. Both test disintegration, biodegradation and compost safety with similar pass marks, but serve different markets. For EU buyers, ask for an EN 13432 certificate from a recognised body covering your exact product, and check EU packaging rules.',
+  pullQuote: 'A compostable certificate is not portable: each one is issued for a named product, thickness and market.',
+  pullAfter: 5,
+  internalLinks: [
+    { anchor: 'IS 17088 guide', targetSlug: 'what-is-is-17088-compostable-plastic-certification-explained' },
+    { anchor: 'CPCB certificate', targetSlug: 'what-is-cpcb-certificate-for-compostable-packaging' },
+    { anchor: 'CIPET guide', targetSlug: 'what-is-cipet-certification-for-compostable-packaging' },
+    { anchor: 'greenwashing checklist', targetSlug: 'how-to-spot-greenwashing-in-eco-friendly-packaging' },
+    { anchor: 'home vs industrial composting', targetSlug: 'home-composting-vs-industrial-composting-what-you-need-to-know' },
+    { anchor: 'Plastic Waste Management Rules 2026', targetSlug: 'plastic-waste-management-rules-2026-packaging-checklist' }
+  ],
+  pageLinks: [
+    { anchor: 'certifications page', href: 'certifications.html' },
+    { anchor: 'ISO 17088:2021', href: 'https://www.iso.org/standard/74994.html', external: true },
+    { anchor: 'EUR-Lex summary of the regulation', href: 'https://eur-lex.europa.eu/EN/legal-content/summary/packaging-and-packaging-waste-from-2026.html', external: true },
+    { anchor: 'food packaging', href: 'products.html?cat=horeca' },
+    { anchor: 'Request a quote', href: 'contact.html' }
+  ],
+  externalReferences: [
+    'EN 13432: Packaging, requirements for packaging recoverable through composting and biodegradation, test scheme and evaluation criteria for the final acceptance of packaging',
+    'ISO 17088:2021, Plastics, organic recycling, specifications for compostable plastics (adopted in India as IS/ISO 17088:2021)',
+    'European Bioplastics, EN 13432 requirements for industrial composting',
+    'TÜV AUSTRIA, OK compost INDUSTRIAL certification scheme',
+    'EUR-Lex, Summary of Regulation (EU) 2025/40 on packaging and packaging waste',
+    'CPCB, Compostable Plastic E-Certification portal'
+  ],
+  takeaways: [
+    'EN 13432 is Europe’s standard for compostable packaging, and IS/ISO 17088:2021 is India’s standard for compostable plastics. Both cover industrial composting only, not home composting.',
+    'The headline pass marks are alike: 90% biodegradation within about six months and 90% disintegration (under 2 mm) within 12 weeks, plus safety limits for compost.',
+    'A CPCB certificate lets you sell in India. It does not replace an EN 13432 certificate for EU buyers, and an EN 13432 certificate does not replace CPCB.',
+    'Certificates are product-specific. Ask for one that names your company, product and thickness, and covers inks and additives.',
+    'The EU’s packaging regulation has applied since 12 August 2026. Compostability is required only for set items, so ask your buyer which product category and country apply.'
+  ],
+  body: [
+    {
+      p: [
+        'If you sell compostable packaging in India, your paperwork is built around IS/ISO 17088 and the CPCB certificate. If you want to sell in Europe, the first question from a buyer is different: is it certified to EN 13432?',
+        'The two standards test compostability in a similar way, so one is not a stranger to the other. But they have different scopes, different certificates and different people who issue them. This guide explains EN 13432 vs IS 17088, what EU buyers ask for, and how to get your export paperwork ready.',
+        'A note on sources. This guide is general information, not legal or regulatory advice. EU rules are changing, so check the official texts and your buyer’s requirements before you ship.'
+      ]
+    },
+    {
+      h: 'What Is EN 13432?',
+      p: [
+        'EN 13432 is the European standard for packaging recoverable through composting and biodegradation. It was built alongside the EU’s old Packaging Directive, and certifiers such as TÜV Austria use it as the reference for their OK compost INDUSTRIAL scheme.',
+        'It applies to packaging only, and only to industrial composting. It does not cover home composting. The EU has since replaced the old directive with a new regulation, covered below.'
+      ]
+    },
+    {
+      h: 'What Is IS/ISO 17088?',
+      p: [
+        'IS/ISO 17088:2021 is India’s adoption of ISO 17088:2021, “Plastics, organic recycling, specifications for compostable plastics”. It covers plastics and products made from plastics that suit organic recycling, not only packaging.',
+        'Under India’s Plastic Waste Management Rules, compostable plastic carry bags and commodities must conform to IS/ISO 17088:2021. The Central Pollution Control Board issues the certificate through its online compostable plastics system, after the product is tested to the standard at an eligible laboratory. Our IS 17088 guide covers the standard in detail.'
+      ]
+    },
+    {
+      h: 'EN 13432 vs IS 17088: What Do They Test?',
+      p: [
+        'Both follow the same four-part logic. The material must disintegrate, it must biodegrade, it must not harm the composting process, and the finished compost must be safe for plants and soil. EN 13432 sets limits for volatile matter and heavy metals, and uses a plant-growth test for ecotoxicity.',
+        'The comparison below shows where they match and where they differ.'
+      ],
+      table: {
+        headers: ['', 'EN 13432', 'IS/ISO 17088:2021'],
+        rows: [
+          ['What it is', 'European standard for packaging recoverable through composting and biodegradation', 'India’s adoption of ISO 17088, specification for compostable plastics'],
+          ['Scope', 'Packaging', 'Plastics and products made from plastics'],
+          ['Composting route', 'Industrial composting only', 'Controlled, industrial composting conditions'],
+          ['Biodegradation', 'At least 90% within 6 months', 'At least 90% within 180 days'],
+          ['Disintegration', 'After 12 weeks, 90% or more passes a 2 mm sieve', 'Within roughly 12 weeks'],
+          ['Safety checks', 'Volatile matter, heavy metals, plant-growth test', 'Heavy metal limits and plant-growth toxicity test'],
+          ['Who certifies', 'Independent certification bodies, such as TÜV Austria and DIN CERTCO', 'CPCB certificate for the manufacturer, based on tests at an eligible laboratory'],
+          ['Marking', 'Voluntary logos such as Seedling and OK compost INDUSTRIAL', 'Required label “Compostable only under industrial composting”, plus certificate details'],
+          ['Where it matters', 'EU buyer specifications', 'Selling in India under the Plastic Waste Management Rules']
+        ]
+      }
+    },
+    {
+      p: [
+        'The headline pass marks are the same, so a product that tests well to one is often a good candidate for the other. But a certificate for one is not a certificate for the other. Each is issued by a different body, for a specific product.'
+      ]
+    },
+    {
+      h: 'EN 13432 vs IS 17088: Which Certificate Do You Need?',
+      ul: [
+        'CPCB is for selling in India. The CPCB certificate is the approval Indian rules require before compostable plastic carry bags and products can be marketed or sold. An EN 13432 certificate does not replace it.',
+        'EN 13432 is what EU buyers name. A CPCB certificate on its own does not show EN 13432 compliance, and a buyer’s specification will usually say which one it wants.',
+        'Certificates are product-specific. They typically name the company, the product, the thickness and the materials, including inks and additives. If you change the product, you may need a new test.',
+        'Marks are voluntary, but buyers expect them. Schemes such as OK compost are not mandatory, yet European buyers often ask for a recognised mark.',
+        'Neither covers home composting. Both standards are about industrial composting. Our guide to home vs industrial composting explains why home compostability is a separate claim.'
+      ]
+    },
+    {
+      h: 'What EU Buyers Ask For',
+      p: [
+        'Expect a short list of questions from a European buyer or importer. Having answers ready speeds up an order.'
+      ],
+      ul: [
+        'An EN 13432 certificate from a recognised body. TÜV AUSTRIA’s OK compost INDUSTRIAL scheme uses EN 13432 as its reference, and TÜV AUSTRIA can also award the Seedling logo, which European Bioplastics authorises for products that comply with EN 13432.',
+        'The exact product on the certificate. The company name, product, thickness and any print or additives must match what you will ship.',
+        'Validity and the issuing body. Check the dates and look the certificate up in the issuer’s records.',
+        'Test reports. Buyers may ask for the underlying laboratory reports, not just the certificate.',
+        'Inks and additives. A scheme such as OK compost INDUSTRIAL covers components, inks and additives, so printed packs need coverage for the print.',
+        'The right claim. Say “industrially compostable”. Do not claim home compostability unless a separate home-compost certificate exists.',
+        'The intended use. Buyers will want to know what the packaging is for, because EU rules treat some uses differently.'
+      ]
+    },
+    {
+      h: 'EU Packaging Rules: What Changed With the PPWR',
+      p: [
+        'The EU’s Packaging and Packaging Waste Regulation, Regulation (EU) 2025/40, replaced the old directive. It entered into force on 11 February 2025 and has applied since 12 August 2026. The EUR-Lex summary of the regulation is the best official starting point.'
+      ],
+      ul: [
+        'Compostable only in set cases. By 12 February 2028, permeable tea and coffee bags, coffee pods and sticky labels on fruit and vegetables must be compostable. Member States may add other formats where the infrastructure exists.',
+        'Very lightweight plastic bags. They are banned unless needed for hygiene or to prevent food waste, and Member States may decide whether those bags must be compostable.',
+        'Industrial standard. Compostable packaging must meet industrial composting standards.',
+        'Standards may be revised. A university presentation notes that the regulation calls for EN 13432:2000 to be revised on composting times and permitted contamination levels, so ask your buyer which version it expects.'
+      ]
+    },
+    {
+      p: [
+        'For an Indian exporter, the lesson is simple: do not assume a compostable bag can be sold anywhere in the EU. Ask the buyer which product category and which country it is for, since Member States can add rules, and check the official texts. Our Plastic Waste Management Rules 2026 guide covers the Indian side.'
+      ]
+    },
+    {
+      h: 'Other Markets: The United States',
+      p: [
+        'US buyers usually ask for ASTM D6400 and BPI certification. ASTM D6400 also expects biodegradation within six months and disintegration through a 2 mm sieve under pilot-scale composting. As with EN 13432, the certificate must name your exact product.'
+      ]
+    },
+    {
+      h: 'Our Certificates and What We Can Share',
+      p: [
+        'Packin Club’s compostable range is made to IS 17088 and is CPCB certified, with CIPET laboratory testing. These are listed on our certifications page, and our CIPET guide explains how laboratory reports sit alongside the CPCB certificate.',
+        'For export orders, we share other certificate documents on request, matched to your product, thickness and destination. Each one applies to specific products, so tell us the product and where it is going, and we confirm which documents cover it before you rely on them.'
+      ]
+    },
+    {
+      h: 'Your Export Paperwork Checklist',
+      ul: [
+        'Get the buyer’s exact requirement in writing, with the standard and version.',
+        'Confirm the product category and destination country, because EU rules differ by use and by Member State.',
+        'Ask which certificate covers your product, thickness, inks and additives.',
+        'Check validity dates and the issuing body’s records.',
+        'Keep your Indian documents ready: IS/ISO 17088 test report, CPCB certificate and CIPET report.',
+        'Ask your importer what conformity documents it needs under the EU packaging regulation.',
+        'State the claim correctly on the pack: industrial composting only. Use our greenwashing checklist to review your wording.'
+      ]
+    },
+    {
+      h: 'Which Packin Club Products Suit Export Orders?',
+      p: [
+        'Export buyers usually start with a few formats. Certificate cover is product-specific, so we confirm the documents for the exact product before you rely on them.'
+      ],
+      ul: [
+        'E-commerce shipments: compostable courier bags and mailers.',
+        'Retail and grocery: compostable carry bags and compostable grocery bags.',
+        'Waste and hygiene: compostable garbage bags.',
+        'Food and hospitality: compostable pouches and compostable cling film.'
+      ]
+    },
+    {
+      h: 'Tell Us Where You Are Exporting',
+      p: [
+        'Send us the product, whether bags, mailers or food packaging, the thickness, the quantity and the destination country, and, if you have it, your buyer’s wording of the requirement. We reply with certificate details and a quote within two business days. Request a quote and we will tell you what we can provide.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      q: 'What is the difference between EN 13432 and IS 17088?',
+      a: 'EN 13432 is Europe’s standard for compostable packaging, and IS/ISO 17088 is India’s standard for compostable plastics. They test in a similar way, but EN 13432 covers packaging only, while IS/ISO 17088 covers plastics and products made from plastics. They are certified by different bodies for different markets.'
+    },
+    {
+      q: 'Is EN 13432 the same as IS 17088?',
+      a: 'No. The tests and pass marks are alike, but the scope, the certifying bodies and the marks differ. EN 13432 covers packaging, while IS/ISO 17088 covers plastics and products made from them. A certificate for one standard is not a certificate for the other.'
+    },
+    {
+      q: 'Does a CPCB certificate satisfy EN 13432?',
+      a: 'No. A CPCB certificate is the approval Indian rules require to market compostable plastic in India. It does not show EN 13432 compliance, so an EU buyer will usually still ask for an EN 13432 certificate from a recognised body.'
+    },
+    {
+      q: 'Do I need EN 13432 to export compostable bags to Europe?',
+      a: 'European buyers commonly ask for it. Legal requirements depend on the product type and the Member State under the EU packaging regulation, so confirm with your buyer and read the official texts before you ship.'
+    },
+    {
+      q: 'How do I check an EN 13432 certificate?',
+      a: 'Ask for the certificate, then look it up in the issuing body’s records. Check that the company, product, thickness, inks and additives match what you will ship, and that it is still valid. TÜV AUSTRIA’s OK compost INDUSTRIAL scheme, for example, covers components, inks and additives.'
+    },
+    {
+      q: 'Is EN 13432 for home composting?',
+      a: 'No. EN 13432 is about industrial composting only. Home compostability is a separate claim that needs its own certification, such as TÜV Austria’s OK compost HOME. Do not describe an industrially compostable product as home compostable on the pack or in your sales material.'
+    },
+    {
+      q: 'What are the EN 13432 pass marks?',
+      a: 'The standard requires at least 90% biodegradation within six months, and after 12 weeks at least 90% of the material must pass a 2 mm sieve. It also sets limits for heavy metals and volatile matter, and requires a plant-growth test on the finished compost.'
+    },
+    {
+      q: 'Which certificates can Packin Club provide for export?',
+      a: 'IS 17088, CPCB and CIPET are listed on our certifications page. Other certificate documents, including export-related ones, are available on request, matched to your product, thickness and destination. Tell us the product and where it is going, and we confirm what applies with your quote.'
+    },
+    {
+      q: 'Are very lightweight compostable bags allowed in the EU?',
+      a: 'The EU packaging regulation bans very lightweight plastic bags unless they are needed for hygiene or to prevent food waste, and Member States may decide whether such bags must be compostable. Check the rules of your destination country before you ship.'
+    },
+    {
+      q: 'What is the minimum order for an export order?',
+      a: 'Packin Club’s minimum order is 100 kg per specification. Send the product, thickness, quantity and destination country through the quote form, and we reply with certificate details, samples and a quote within two business days.'
+    }
+  ]
+},
 
  ];
   // category brand colour for hero blocks
@@ -4907,7 +5393,9 @@
     'how-to-switch-to-compostable-packaging': 'thumbnail_blog/how-to-switch-to-compostable-packaging.webp',
     'what-is-cipet-certification-for-compostable-packaging': 'thumbnail_blog/what-is-cipet-certification-for-compostable-packaging.webp',
     'compostable-stretch-film-india': 'thumbnail_blog/compostable-stretch-film-india.webp',
-    'compostable-packaging-india-2027': 'thumbnail_blog/compostable-packaging-india-2027.webp'
+    'compostable-packaging-india-2027': 'thumbnail_blog/compostable-packaging-india-2027.webp',
+    'compostable-prasadam-pouches-temples-festivals': 'thumbnail_blog/compostable-prasadam-pouches-temples-festivals.webp',
+    'en-13432-vs-is-17088-exporting-compostable-packaging': 'thumbnail_blog/en-13432-vs-is-17088-exporting-compostable-packaging.webp'
   };
   POSTS.forEach(function (p) {
     p.slug = p.slug || slug(p.title);
