@@ -38,7 +38,9 @@ const RELATED_PRODUCTS = {
   'compostable-packaging-for-quick-commerce-and-dark-stores': ['compostable-carry-bags-on-roll', 'compostable-grocery-bags-on-roll', 'compostable-carry-bags', 'compostable-courier-bags-mailers'],
   'compostable-bags-price-in-india': ['compostable-carry-bags', 'compostable-courier-bags-mailers', 'compostable-garbage-bags', 'compostable-grocery-bags'],
   'compostable-garbage-bags-india': ['compostable-garbage-bags', 'compostable-garbage-bag-on-roll', 'compostable-pet-poop-bags'],
-  'how-to-switch-to-compostable-packaging': ['compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-garment-bags', 'compostable-pouches']
+  'how-to-switch-to-compostable-packaging': ['compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-garment-bags', 'compostable-pouches'],
+  'compostable-prasadam-pouches-temples-festivals': ['compostable-prasadam-pouches', 'compostable-pouches', 'compostable-bread-pouch', 'compostable-carry-bags'],
+  'en-13432-vs-is-17088-exporting-compostable-packaging': ['compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-garbage-bags', 'compostable-garment-bags']
 };
 const KEEP_READING = {
   'what-is-cipet-certification-for-compostable-packaging': ['what-is-cpcb-certificate-for-compostable-packaging', 'what-is-is-17088-compostable-plastic-certification-explained', 'how-to-spot-greenwashing-in-eco-friendly-packaging'],
@@ -49,7 +51,9 @@ const KEEP_READING = {
   'compostable-packaging-for-quick-commerce-and-dark-stores': ['compostable-courier-bags-for-e-commerce-the-complete-guide', 'courier-bag-sizes-chart', 'compostable-bags-price-in-india'],
   'compostable-bags-price-in-india': ['the-true-cost-of-switching-to-compostable-packaging', 'compostable-packaging-for-quick-commerce-and-dark-stores', 'plastic-waste-management-rules-2026-packaging-checklist'],
   'compostable-garbage-bags-india': ['what-is-cpcb-certificate-for-compostable-packaging', 'compostable-bags-price-in-india', 'home-composting-vs-industrial-composting-what-you-need-to-know'],
-  'how-to-switch-to-compostable-packaging': ['compostable-courier-bags-for-e-commerce-the-complete-guide', 'the-true-cost-of-switching-to-compostable-packaging', 'courier-bag-sizes-chart']
+  'how-to-switch-to-compostable-packaging': ['compostable-courier-bags-for-e-commerce-the-complete-guide', 'the-true-cost-of-switching-to-compostable-packaging', 'courier-bag-sizes-chart'],
+  'compostable-prasadam-pouches-temples-festivals': ['india-s-single-use-plastic-ban-a-practical-compliance-guide-for-businesses', 'home-composting-vs-industrial-composting-what-you-need-to-know', 'what-is-cpcb-certificate-for-compostable-packaging'],
+  'en-13432-vs-is-17088-exporting-compostable-packaging': ['what-is-is-17088-compostable-plastic-certification-explained', 'what-is-cipet-certification-for-compostable-packaging', 'how-to-spot-greenwashing-in-eco-friendly-packaging']
 };
 
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
