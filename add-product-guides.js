@@ -90,6 +90,7 @@ const G = {
   courier: 'compostable-courier-bags-for-e-commerce-the-complete-guide',
   food: 'compostable-packaging-for-restaurants-and-cloud-kitchens',
   long: 'how-long-does-compostable-packaging-take-to-decompose',
+  prasad: 'compostable-prasadam-pouches-temples-festivals',
   pwm: 'plastic-waste-management-rules-2026-packaging-checklist',
   qc: 'compostable-packaging-for-quick-commerce-and-dark-stores',
   price: 'compostable-bags-price-in-india'
@@ -118,7 +119,7 @@ const GUIDES = {
   'compostable-grocery-bags': [G.qc, G.price, G.pwm],
   'compostable-loop-handle-bags': [G.price, G.eco, G.green],
   'compostable-pet-poop-bags': [G.eco, G.long, G.vs],
-  'compostable-prasadam-pouches': [G.what, G.is17088, G.vs]
+  'compostable-prasadam-pouches': [G.prasad, G.is17088, G.vs]
 };
 
 // ---------- sanity check: every slug used above must exist ----------
