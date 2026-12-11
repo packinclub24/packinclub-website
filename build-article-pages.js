@@ -68,6 +68,13 @@ const LI_STYLE = "display:flex; gap:12px; align-items:flex-start; font-family:'S
 const DOT = '<span style="flex:none; margin-top:8px; width:6px; height:6px; border-radius:50%; background:#6FAF45;"></span>';
 
 function build(slug) {
+  // SAFETY: pages upgraded by the 2026-12 blog content project carry a pc-blog-upgrade marker and contain content
+  // (diagrams, extra sections and FAQs) that blog-data.js does not hold. Rebuilding would silently erase it.
+  { const cur = path.join(ROOT, slug + '.html');
+    if (fs.existsSync(cur) && /<!-- pc-blog-upgrade:/.test(fs.readFileSync(cur, 'utf8')) && !process.env.FORCE_OVERWRITE_UPGRADED) {
+      console.error('SKIPPED ' + slug + '.html: upgraded page (pc-blog-upgrade marker). Edit the page directly, or set FORCE_OVERWRITE_UPGRADED=1 to rebuild from blog-data.js and lose the upgrades.');
+      return;
+    } }
   const post = bySlug(slug);
   if (!post) throw new Error('No post with slug ' + slug + ' in blog-data.js');
   const url = SITE + slug + '.html';
@@ -180,7 +187,7 @@ function build(slug) {
     const d = JSON.parse(json);
     if (d['@type'] === 'Article') {
       d.headline = post.title; d.description = post.metaDescription; d.image = [SITE + 'thumbnail_blog/' + ogName];
-      d.datePublished = post.date; d.dateModified = post.date; d.mainEntityOfPage['@id'] = url;
+      d.datePublished = post.date; d.dateModified = post.dateModified || post.date; d.mainEntityOfPage['@id'] = url;
     } else if (d['@type'] === 'FAQPage') {
       d.mainEntity = post.faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }));
     } else if (d['@type'] === 'BreadcrumbList') {

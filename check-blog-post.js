@@ -154,6 +154,30 @@ if (FIX && !hasRelated) {
 }
 ok('"Related products" block at the end of the article', hasRelated, 'Run again with --fix.');
 
+// ---- 4b. diagram, dashes, FAQ schema, dates (added by the 2026-12 blog content project)
+{
+  const art = article.split('class="pc-related-products"')[0];
+  const figs = art.match(/<figure[\s\S]*?<\/figure>/g) || [];
+  const svgTag = figs.length ? (figs[0].match(/<svg[^>]*>/) || [''])[0] : '';
+  const labelled = (svgTag.match(/aria-labelledby="([^"]+)"/) || [, ''])[1].split(/\s+/).filter(Boolean);
+  const idsOk = labelled.length >= 2 && labelled.every(id => new RegExp('id="' + id + '"').test(figs[0] || ''));
+  ok('Exactly one explanatory diagram (figure with inline SVG) (now ' + figs.length + ')', figs.length === 1 && /<svg/.test(figs[0] || ''), 'Add one <figure> with an inline <svg>.');
+  ok('Diagram SVG has role="img", <title>, <desc> and matching aria-labelledby ids', /role="img"/.test(svgTag) && /<title/.test(figs[0] || '') && /<desc/.test(figs[0] || '') && idsOk);
+  ok('Diagram has a visible figcaption', /<figcaption[^>]*>[^<]{15,}/.test(figs[0] || ''));
+  ok('No external URLs, scripts or images inside the diagram', !/(href|src)="https?:|<script|<image|<foreignObject/i.test(figs[0] || ''));
+  const dashes = (plain(art).match(/\u2014/g) || []).length;
+  ok('No em dashes in the article text (now ' + dashes + ')', dashes === 0, 'Use commas, colons or full stops.');
+  const faqCount = (art.match(/<details class="pc-faq"/g) || []).length;
+  ok('8 to 10 FAQs (now ' + faqCount + ')', faqCount >= 8 && faqCount <= 10);
+  let ld = null; (s.match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g) || []).forEach(b => { try { const d = JSON.parse(b.replace(/<\/?script[^>]*>/g, '')); if (d['@type'] === 'FAQPage') ld = d; } catch (e) {} });
+  const vis = [...art.matchAll(/<details class="pc-faq"><summary>([\s\S]*?)<span class="pc-faq-plus"><\/span><\/summary><div class="pc-faq-a">([\s\S]*?)<\/div><\/details>/g)].map(m => [plain(m[1]), plain(m[2])].map(x => x.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')));
+  ok('FAQPage schema matches the visible FAQs word for word', !!ld && ld.mainEntity.length === vis.length && ld.mainEntity.every((e, i) => e.name === vis[i][0] && e.acceptedAnswer.text === vis[i][1]));
+  let dp = '', dm = ''; (s.match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g) || []).forEach(b => { try { const d = JSON.parse(b.replace(/<\/?script[^>]*>/g, '')); if (d['@type'] === 'Article') { dp = d.datePublished || ''; dm = d.dateModified || ''; } } catch (e) {} });
+  ok('Article schema dateModified is set and not before datePublished', !!dm && dm >= dp, 'dateModified=' + dm + ' datePublished=' + dp);
+  const tocIds = [...s.matchAll(/class="pc-toc-link"/g)].length, h2n = (art.match(/<h2 id="h-/g) || []).length;
+  ok('Every article H2 has a sidebar TOC link (' + h2n + ' H2, ' + (tocIds - 1) + ' links + FAQ link)', tocIds === h2n + 1);
+}
+
 // ---- 5. registered elsewhere
 const reg = (f, label) => { try { ok('Listed in ' + label, fs.readFileSync(f, 'utf8').includes(slug)); } catch (e) { ok('Listed in ' + label, false, f + ' not found (run from the project root)'); } };
 reg('blog-data.js', 'blog-data.js (with author: \'Vikas Jha\')'); reg('sitemap.xml', 'sitemap.xml'); reg('llms.txt', 'llms.txt');
