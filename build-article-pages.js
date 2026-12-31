@@ -40,7 +40,14 @@ const RELATED_PRODUCTS = {
   'compostable-garbage-bags-india': ['compostable-garbage-bags', 'compostable-garbage-bag-on-roll', 'compostable-pet-poop-bags'],
   'how-to-switch-to-compostable-packaging': ['compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-garment-bags', 'compostable-pouches'],
   'compostable-prasadam-pouches-temples-festivals': ['compostable-prasadam-pouches', 'compostable-pouches', 'compostable-bread-pouch', 'compostable-carry-bags'],
-  'en-13432-vs-is-17088-exporting-compostable-packaging': ['compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-garbage-bags', 'compostable-garment-bags']
+  'en-13432-vs-is-17088-exporting-compostable-packaging': ['compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-garbage-bags', 'compostable-garment-bags'],
+  'how-to-choose-compostable-packaging-manufacturer-india': ['compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-garbage-bags', 'compostable-pouches'],
+  'compostable-vs-plastic-vs-paper-packaging': ['compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-pouches', 'compostable-garbage-bags'],
+  'compostable-bags-shelf-life-and-storage': ['compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-garbage-bags', 'compostable-pouches'],
+  'pla-vs-pbat-vs-starch-blends-compostable-materials': ['compostable-courier-bags-mailers', 'compostable-pouches', 'compostable-cling-film', 'compostable-shrink-film'],
+  'compostable-garment-bags-india': ['compostable-garment-bags', 'compostable-courier-bags-mailers', 'compostable-carry-bags', 'compostable-pouches'],
+  'compostable-bakery-packaging-india': ['compostable-bread-pouch', 'compostable-hot-liquid-pouches', 'compostable-pouches', 'compostable-cling-film'],
+  'compostable-cling-film-vs-shrink-film-india': ['compostable-cling-film', 'compostable-shrink-film', 'compostable-stretch-film', 'compostable-pouches']
 };
 const KEEP_READING = {
   'what-is-cipet-certification-for-compostable-packaging': ['what-is-cpcb-certificate-for-compostable-packaging', 'what-is-is-17088-compostable-plastic-certification-explained', 'how-to-spot-greenwashing-in-eco-friendly-packaging'],
@@ -53,7 +60,14 @@ const KEEP_READING = {
   'compostable-garbage-bags-india': ['what-is-cpcb-certificate-for-compostable-packaging', 'compostable-bags-price-in-india', 'home-composting-vs-industrial-composting-what-you-need-to-know'],
   'how-to-switch-to-compostable-packaging': ['compostable-courier-bags-for-e-commerce-the-complete-guide', 'the-true-cost-of-switching-to-compostable-packaging', 'courier-bag-sizes-chart'],
   'compostable-prasadam-pouches-temples-festivals': ['india-s-single-use-plastic-ban-a-practical-compliance-guide-for-businesses', 'home-composting-vs-industrial-composting-what-you-need-to-know', 'what-is-cpcb-certificate-for-compostable-packaging'],
-  'en-13432-vs-is-17088-exporting-compostable-packaging': ['what-is-is-17088-compostable-plastic-certification-explained', 'what-is-cipet-certification-for-compostable-packaging', 'how-to-spot-greenwashing-in-eco-friendly-packaging']
+  'en-13432-vs-is-17088-exporting-compostable-packaging': ['what-is-is-17088-compostable-plastic-certification-explained', 'what-is-cipet-certification-for-compostable-packaging', 'how-to-spot-greenwashing-in-eco-friendly-packaging'],
+  'how-to-choose-compostable-packaging-manufacturer-india': ['what-is-is-17088-compostable-plastic-certification-explained', 'how-to-spot-greenwashing-in-eco-friendly-packaging', 'compostable-bags-price-in-india'],
+  'compostable-vs-plastic-vs-paper-packaging': ['plastic-waste-management-rules-2026-packaging-checklist', 'the-true-cost-of-switching-to-compostable-packaging', 'compostable-bags-price-in-india'],
+  'compostable-bags-shelf-life-and-storage': ['compostable-stretch-film-india', 'how-long-does-compostable-packaging-take-to-decompose', 'how-to-switch-to-compostable-packaging'],
+  'pla-vs-pbat-vs-starch-blends-compostable-materials': ['what-is-is-17088-compostable-plastic-certification-explained', 'compostable-vs-biodegradable-packaging-what-s-the-real-difference', 'home-composting-vs-industrial-composting-what-you-need-to-know'],
+  'compostable-garment-bags-india': ['en-13432-vs-is-17088-exporting-compostable-packaging', 'how-to-spot-greenwashing-in-eco-friendly-packaging', 'compostable-bags-price-in-india'],
+  'compostable-bakery-packaging-india': ['compostable-packaging-for-restaurants-and-cloud-kitchens', 'compostable-prasadam-pouches-temples-festivals', 'home-composting-vs-industrial-composting-what-you-need-to-know'],
+  'compostable-cling-film-vs-shrink-film-india': ['compostable-stretch-film-india', 'compostable-bags-price-in-india', 'compostable-bags-shelf-life-and-storage']
 };
 
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
